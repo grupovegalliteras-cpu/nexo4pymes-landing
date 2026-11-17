@@ -1,0 +1,179 @@
+import Link from "@/components/i18n/Enlace";
+import { Destacado, Nota, Senales, CtaPost, VolverAlBlog, FechaArticulo } from "@/components/blog/Bloques";
+import { esquemaArticulo, grafoPagina } from "@/lib/esquema";
+import { marca } from "@/content/marca";
+import { fechaPublicacion, fechaRevision } from "@/content/articulos";
+import { waLink } from "@/lib/whatsapp";
+
+<nav aria-label="Ruta de navegación" className="font-mono text-[11px] uppercase tracking-[0.12em] text-fg-3">
+  <Link href="/" className="text-brand">Inicio</Link> › <Link href="/blog" className="text-brand">Blog</Link> › Ejemplos de respuestas automáticas
+</nav>
+
+<div className="mt-6 font-mono text-[11px] uppercase tracking-[0.14em] text-brand">WhatsApp · 6 min de lectura</div>
+
+<FechaArticulo ruta="/blog/ejemplos-respuestas-automaticas-whatsapp" />
+
+# Ejemplos de respuestas automáticas para WhatsApp Business
+
+<div className="mt-6 border-l-2 border-brand pl-5 text-[18px] leading-relaxed text-fg">
+  Textos para copiar, cambiar cuatro datos y pegar. Están escritos para negocios de servicios
+  —obra, mantenimiento, clínicas, talleres— y todos siguen la misma regla: **decir cuándo
+  contestas de verdad, dar salida a lo urgente y pedir ya lo que vas a necesitar igual.**
+</div>
+
+<Nota>
+  <p>
+    Si lo que buscas es **dónde se activan**, están en Ajustes → Herramientas para la empresa
+    de la app de WhatsApp Business, y lo explicamos paso a paso en{" "}
+    <Link href="/blog/respuestas-automaticas-whatsapp-business" className="text-brand">cómo se ponen las respuestas automáticas</Link>.
+    Esta página es solo el texto.
+  </p>
+</Nota>
+
+## Mensaje de ausencia
+
+Es el que más se usa y el que peor suele estar escrito. Sale fuera de tu horario, que es
+justo cuando entra lo urgente.
+
+### Oficio de urgencias (fontanería, cerrajería, electricidad)
+
+> Gracias por escribir. Ahora mismo no estoy en el móvil, pero **leo los mensajes a primera
+> hora y te contesto antes de las 9:30**.
+>
+> Si es una urgencia de agua: cierra la llave de paso (suele estar bajo el fregadero o en la
+> entrada) y llámame al 600 00 00 00.
+>
+> Si puede esperar a mañana, mándame el pueblo, qué pasa y una foto, y te digo precio y
+> cuándo puedo ir.
+
+### Mantenimiento, limpieza, jardinería, piscinas
+
+> Hola, gracias por escribir. Estamos fuera de horario; **te contestamos mañana por la
+> mañana**.
+>
+> Para ir rápido, mándanos mientras tanto: el pueblo, si es para una vivienda o para una
+> comunidad, y cada cuánto lo necesitas.
+>
+> Si eres cliente y es una avería, escribe URGENTE y lo vemos lo primero.
+
+### Clínica, taller, consulta con cita
+
+> Gracias por tu mensaje. Ahora estamos cerrados. **Contestamos mañana a partir de las 9:00**,
+> por orden de llegada.
+>
+> Si quieres cita, dinos tu nombre y dos momentos que te vengan bien y te confirmamos uno.
+>
+> Si vienes a recoger algo, el horario es de 9:00 a 14:00 y de 16:00 a 19:00.
+
+### Vacaciones o cierre
+
+> Estamos cerrados del 24 de diciembre al 7 de enero. **A partir del 8 contestamos todo por
+> orden.**
+>
+> Si es urgente estos días, llama al 600 00 00 00 (Juan, que se queda de guardia).
+>
+> Si es un presupuesto, déjalo escrito aquí y será de los primeros en salir.
+
+<Destacado titulo="Lo que no hay que escribir">
+  «Gracias por tu mensaje. Te responderemos en horario comercial, de 9:00 a 18:00.»
+
+  Ese texto le dice a quien tiene una fuga a las 23:40 dos cosas: que nadie va a ir y que le
+  toca escribir al siguiente. **Antes de la respuesta automática al menos quedaba la duda.**
+  Un horario no es una respuesta.
+</Destacado>
+
+## Mensaje de bienvenida
+
+Sale una sola vez, la primera vez que alguien te escribe (y de nuevo si pasan 14 días sin
+hablar). Como no se repite, úsalo para lo que no cambia nunca: **nunca para una promoción**,
+que caduca y se queda ahí meses.
+
+> Hola, soy Marta, de Reformas Sa Pobla. Hacemos baños y cocinas completas en la zona de
+> Inca, Sa Pobla y Muro.
+>
+> Para darte precio necesito tres cosas: **el pueblo, los metros aproximados y una foto de
+> cómo está ahora**. Con eso te digo una horquilla el mismo día.
+>
+> Presupuesto en firme, siempre después de ir a verlo. Es gratis y no compromete.
+
+## Respuestas rápidas
+
+Son textos tuyos guardados con un atajo: escribes `/precio` y sale el párrafo entero. No
+salen solas, las disparas tú, y son lo que más tiempo ahorra al día.
+
+Las cinco que vale la pena tener escritas desde hoy:
+
+<Senales items={[
+  { fuerte: "/zona", texto: "«Trabajamos en Palma, Marratxí, Bunyola y Esporles. Fuera de ahí hay un suplemento de desplazamiento de 25 €, te lo digo antes de ir.»" },
+  { fuerte: "/precio", texto: "«La visita de diagnóstico son 45 € + IVA y se descuentan si haces el trabajo. A partir de ahí, presupuesto cerrado por escrito.»" },
+  { fuerte: "/datos", texto: "«Para abrir el aviso necesito: nombre completo, dirección con número y piso, teléfono y qué pasa. Si puedes, una foto.»" },
+  { fuerte: "/cuando", texto: "«Esta semana tengo jueves por la mañana y viernes por la tarde. Dime cuál te va mejor y te lo reservo.»" },
+  { fuerte: "/factura", texto: "«Para la factura necesito nombre o razón social, NIF y dirección fiscal. Te la mando por aquí en PDF.»" },
+]}/>
+
+## «Respuestas automáticas con opciones»: lo que la app no hace
+
+Es lo que más gente busca después de poner las tres anteriores: un menú del tipo «escribe 1
+para presupuesto, 2 para urgencias». **La app de WhatsApp Business no lo hace.** Los menús
+con botones son de la API, y eso ya es otro escalón —y otro gasto— que explicamos en{" "}
+<Link href="/blog/chatbot-whatsapp-gratis" className="text-brand">chatbot de WhatsApp gratis</Link>.
+
+Y aunque pudieras, piénsalo dos veces: los menús numerados envejecen mal. Quien ya ha hablado
+con una IA los reconoce al segundo mensaje, y la gente escribe como habla, no eligiendo
+números.
+
+## Cómo quitarlas
+
+En la misma pantalla donde se activan: **Ajustes → Herramientas para la empresa → Mensaje de
+ausencia** (o de bienvenida) y desactivas el interruptor. Las respuestas rápidas se borran
+una a una desde su lista.
+
+Si las quitas porque te daban vergüenza, el problema casi nunca era tenerlas: era el texto.
+Prueba antes con uno de los de arriba.
+
+## En resumen
+
+<Senales items={[
+  { fuerte: "Di cuándo contestas, no cuándo abres.", texto: "«Mañana antes de las 9:30» vale más que «horario de 9 a 18»." },
+  { fuerte: "Da siempre una salida a lo urgente.", texto: "Un número que alguien coja de verdad, o una instrucción que sirva ahora mismo." },
+  { fuerte: "Pide ya lo que vas a pedir igual.", texto: "Pueblo, foto y qué pasa. Te ahorra media conversación al día siguiente." },
+  { fuerte: "La bienvenida no es un escaparate de ofertas.", texto: "Sale una vez: úsala para lo que no cambia." },
+  { fuerte: "Los menús con opciones no son de la app.", texto: "Eso ya es la API, y además envejece mal." },
+]}/>
+
+<CtaPost
+  titulo="¿Quieres que te los escribamos con tus datos?"
+  boton="Escribirnos por WhatsApp"
+  href={waLink("GENERAL")}
+  externo
+>
+  <p>
+    Mándanos a qué te dedicas, tu zona y tu horario real y te devolvemos los tres textos
+    listos para pegar. Sin coste y sin que tengas que contratar nada.
+  </p>
+  <p>
+    Si con eso te apañas, nos parece bien: es lo que recomendamos a quien recibe pocos
+    mensajes.
+  </p>
+</CtaPost>
+
+<VolverAlBlog />
+
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify(
+      grafoPagina([
+        esquemaArticulo({
+          lang: "es",
+          titulo: "Ejemplos de respuestas automáticas para WhatsApp Business",
+          descripcion:
+            "Textos listos para copiar de mensaje de ausencia, bienvenida y respuestas rápidas para negocios de servicios, más por qué los menús con opciones no son de la app.",
+          url: `${marca.dominio}/blog/ejemplos-respuestas-automaticas-whatsapp`,
+          fecha: fechaPublicacion("/blog/ejemplos-respuestas-automaticas-whatsapp"),
+          actualizado: fechaRevision("/blog/ejemplos-respuestas-automaticas-whatsapp"),
+        }),
+      ]),
+    ),
+  }}
+/>

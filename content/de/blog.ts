@@ -9,6 +9,27 @@ export const blogHome = {
   publicados: [
     {
       etiqueta: "WhatsApp · 8 Min.",
+      titulo: "Ein WhatsApp-Chatbot, der Termine vergibt",
+      resumen:
+        "Wie ein Terminassistent wirklich an den Kalender angebunden wird und warum die Erinnerung die einzige Nachricht ist, die Geld kostet. Auf Spanisch verfasst.",
+      href: "/blog/chatbot-whatsapp-agendar-citas",
+    },
+    {
+      etiqueta: "WhatsApp · 7 Min.",
+      titulo: "WhatsApp Business API: was sie wirklich kostet",
+      resumen:
+        "Es gibt keinen einzelnen Preis, es gibt vier Rechnungen. Welche welche ist und was man fragen sollte. Auf Spanisch verfasst.",
+      href: "/blog/whatsapp-business-api-precio",
+    },
+    {
+      etiqueta: "WhatsApp · 6 Min.",
+      titulo: "Beispiele für automatische Antworten in WhatsApp Business",
+      resumen:
+        "Fertige Texte für Abwesenheit, Begrüßung und Schnellantworten für Dienstleistungsbetriebe. Auf Spanisch verfasst.",
+      href: "/blog/ejemplos-respuestas-automaticas-whatsapp",
+    },
+    {
+      etiqueta: "WhatsApp · 8 Min.",
       titulo: "Ein kostenloser WhatsApp-Chatbot: wie weit er reicht",
       resumen:
         "Die drei Stufen des Kostenlosen und was wirklich Geld kostet. Auf Spanisch verfasst: die englische und deutsche Fassung werden nicht mehr gepflegt.",

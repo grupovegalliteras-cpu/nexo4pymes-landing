@@ -1,0 +1,165 @@
+import Link from "@/components/i18n/Enlace";
+import { Destacado, Nota, Senales, CtaPost, VolverAlBlog, FechaArticulo } from "@/components/blog/Bloques";
+import { esquemaArticulo, grafoPagina } from "@/lib/esquema";
+import { marca } from "@/content/marca";
+import { fechaPublicacion, fechaRevision } from "@/content/articulos";
+import { waLink } from "@/lib/whatsapp";
+import { PLANES } from "@/content/producto";
+
+<nav aria-label="Ruta de navegación" className="font-mono text-[11px] uppercase tracking-[0.12em] text-fg-3">
+  <Link href="/" className="text-brand">Inicio</Link> › <Link href="/blog" className="text-brand">Blog</Link> › Precio de la API de WhatsApp
+</nav>
+
+<div className="mt-6 font-mono text-[11px] uppercase tracking-[0.14em] text-brand">WhatsApp · 7 min de lectura</div>
+
+<FechaArticulo ruta="/blog/whatsapp-business-api-precio" />
+
+# WhatsApp Business API: cuánto cuesta de verdad
+
+<div className="mt-6 border-l-2 border-brand pl-5 text-[18px] leading-relaxed text-fg">
+  Buscas un precio y encuentras veinte cifras distintas. No es que te estén mintiendo: es que
+  **no hay un precio, hay cuatro facturas**, y casi todos los artículos mezclan dos. Esto es
+  cuál es cada una, cuál se lleva el dinero de verdad y qué preguntar para que te den un
+  número que signifique algo.
+</div>
+
+## Las cuatro facturas
+
+<Senales items={[
+  { fuerte: "Meta, por mensaje.", texto: "Lo que cobra WhatsApp por entregar cada mensaje que sale de tu empresa. Es la más pequeña y la que todo el mundo busca." },
+  { fuerte: "El proveedor que te conecta.", texto: "La cuota mensual de la plataforma o del BSP. Aquí es donde está casi todo el gasto recurrente." },
+  { fuerte: "El cerebro.", texto: "Si quien contesta es una IA, cada respuesta consume tokens y los tokens se pagan." },
+  { fuerte: "El montaje.", texto: "Contarle tu negocio y dejarlo funcionando. Es de una vez, y es lo que separa un asistente útil de uno que inventa." },
+]}/>
+
+El error que hace que las cuentas no cuadren es confundir la primera con la segunda. **Meta
+no cobra por el acceso a la API**: no hay cuota de alta ni mensualidad por usarla. Lo que
+pagas al mes se lo pagas a quien te la conecta, no a WhatsApp.
+
+## Lo que cobra Meta, con sus reglas
+
+Tres reglas cambian la cuenta más que cualquier tarifa:
+
+<Senales items={[
+  { fuerte: "Los mensajes que te escriben no se pagan.", texto: "Meta solo cobra los que salen de la empresa, y solo si se entregan." },
+  { fuerte: "Se paga por mensaje, no por conversación.", texto: "Desde el 1 de julio de 2025. Si lees un precio «por conversación de 24 horas», es de antes y ya no aplica." },
+  { fuerte: "Los primeros 1.000 mensajes de servicio del mes son gratis.", texto: "Por cada número de empresa. Se reinician cada mes, no se acumulan, y se cobra desde el 1.001." },
+]}/>
+
+Y una cuarta que decide a qué tarifa va cada mensaje: **la ventana de atención al cliente**.
+Se abre cuando el cliente te escribe, dura 24 horas y se reinicia con cada mensaje suyo.
+
+- **Dentro de la ventana** puedes escribir libremente. Eso es la categoría **servicio**, y es
+  la que tiene las 1.000 gratis al mes.
+- **Fuera de la ventana** solo puedes escribir con una **plantilla aprobada** por Meta. Según
+  para qué sea, va en **utilidad** (un recordatorio, un aviso de que vas de camino),
+  **marketing** (una promoción, lo más caro de todo) o **autenticación** (un código).
+  Ninguna de las tres tiene tramo gratuito.
+
+<Destacado titulo="Qué significa esto para un negocio pequeño">
+  Un asistente que atiende a quien te escribe trabaja **el 100 % del tiempo dentro de la
+  ventana**. Mil mensajes de servicio al mes son unas treinta respuestas al día, todos los
+  días. Una clínica pequeña, un taller o un fontanero no llegan.
+
+  O sea que para la mayoría, **lo que cobra Meta es prácticamente cero**. Si alguien te
+  presenta el gasto de WhatsApp como el grueso del presupuesto, o no ha mirado las tarifas o
+  está inflando la factura. Lo único que crece con tus clientes son las plantillas: los
+  recordatorios y los seguimientos que salen fuera de la ventana.
+</Destacado>
+
+### Por qué no te damos aquí un precio en céntimos
+
+Porque cualquier cifra que publiquemos envejece y te haría presupuestar mal.
+
+Meta publica su tarifa **por país del destinatario y por moneda** —hay dieciséis, y la moneda
+se elige al crear la cuenta y luego no se cambia así como así—, y solo puede modificarla **el
+primer día de un trimestre**, avisando con un mes de antelación como mínimo. Si miras tres
+blogs vas a ver tres números, y además algunos dan dólares donde otros dan euros.
+
+<Nota>
+  <p>
+    **Comprobado el 17 de noviembre de 2026** en la documentación de precios de la plataforma
+    de WhatsApp Business de Meta, cuyo último cambio entró en vigor el 1 de octubre de 2026.
+    Las reglas de este artículo —entrantes gratis, cobro por mensaje, 1.000 de servicio al
+    mes, plantillas fuera de la ventana— son de la propia documentación de Meta. Las tarifas
+    concretas para España míralas en la tabla de Meta el día que hagas el número.
+  </p>
+</Nota>
+
+## La factura que de verdad duele
+
+No es la de Meta: es la del intermediario. Para hablar con la API hay que pasar por alguien,
+y ahí te vas a encontrar tres formas de cobrar:
+
+- **Cuota fija al mes.** Lo más común y lo más fácil de comparar.
+- **Cuota más un recargo por mensaje.** Cuidado: algunos cobran un margen encima de la tarifa
+  de Meta. Pregunta si lo que te facturan por mensaje es la tarifa de Meta tal cual o lleva
+  recargo.
+- **Por agente o por usuario.** Pensado para equipos de atención grandes. Para un negocio de
+  cinco personas suele salir caro sin motivo.
+
+Twilio, los BSP y las plataformas de bots entran todas por aquí. Son buenas herramientas; lo
+que hay que saber es que **ese es el gasto recurrente real**, no los céntimos de Meta.
+
+## Las cuatro preguntas que dan un número comparable
+
+1. **¿La tarifa por mensaje que me facturáis es la de Meta o lleva recargo?**
+2. **¿Cuántas plantillas entran y quién las tiene aprobadas?** Las plantillas son lo único
+   que crece con tu volumen, y si están en la cuenta del proveedor no son tuyas.
+3. **¿A nombre de quién queda el número y la cuenta de WhatsApp Business?** Si es del
+   proveedor, el día que te vayas no te llevas ni el número ni el historial.
+4. **¿Qué pasa el mes que me entra el doble?** Que te digan si hay tope, si corta o si
+   factura de más, y cuánto.
+
+## En resumen
+
+<Senales items={[
+  { fuerte: "Meta no cobra el acceso.", texto: "No hay cuota de API. Lo que pagas al mes es del proveedor que te conecta." },
+  { fuerte: "Lo entrante es gratis y hay 1.000 de servicio al mes.", texto: "Para un negocio pequeño, la factura de Meta tiende a cero." },
+  { fuerte: "Lo que crece es lo que sale fuera de la ventana.", texto: "Recordatorios, seguimientos y promociones. Van por plantilla y se pagan desde el primero." },
+  { fuerte: "Los precios por conversación son de antes de julio de 2025.", texto: "Si un artículo habla de conversaciones de 24 horas, está desactualizado." },
+  { fuerte: "El número y las plantillas, a tu nombre.", texto: "Es lo que decide si puedes cambiar de proveedor sin empezar de cero." },
+]}/>
+
+Nosotros no te facturamos los mensajes aparte: los planes empiezan en{" "}
+{PLANES[0].precio} € al mes e incluyen un número de conversaciones, y están{" "}
+<Link href="/#precios" className="text-brand">publicados en la portada</Link>.
+
+Si lo que buscabas es hasta dónde se llega sin pagar nada, está en{" "}
+<Link href="/blog/chatbot-whatsapp-gratis" className="text-brand">chatbot de WhatsApp gratis</Link>.
+Si lo que te preocupa es si esto se puede hacer sin saltarte las normas de Meta,{" "}
+<Link href="/blog/meta-bots-ia-whatsapp" className="text-brand">lo contamos aquí</Link>.
+
+<CtaPost
+  titulo="¿Te han pasado un presupuesto y no sabes qué incluye?"
+  boton="Escribirnos por WhatsApp"
+  href={waLink("GENERAL")}
+  externo
+>
+  <p>
+    Mándanoslo y te decimos qué parte es de Meta, qué parte es del proveedor y qué pasa si un
+    mes te entra el doble. Aunque sea de la competencia y aunque la respuesta sea que está
+    bien de precio.
+  </p>
+</CtaPost>
+
+<VolverAlBlog />
+
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify(
+      grafoPagina([
+        esquemaArticulo({
+          lang: "es",
+          titulo: "WhatsApp Business API: cuánto cuesta de verdad",
+          descripcion:
+            "Las cuatro facturas de la API de WhatsApp, por qué Meta no cobra el acceso, qué entra en los 1.000 mensajes gratis al mes y qué preguntar para comparar presupuestos.",
+          url: `${marca.dominio}/blog/whatsapp-business-api-precio`,
+          fecha: fechaPublicacion("/blog/whatsapp-business-api-precio"),
+          actualizado: fechaRevision("/blog/whatsapp-business-api-precio"),
+        }),
+      ]),
+    ),
+  }}
+/>

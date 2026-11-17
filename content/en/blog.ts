@@ -9,6 +9,27 @@ export const blogHome = {
   publicados: [
     {
       etiqueta: "WhatsApp · 8 min",
+      titulo: "A WhatsApp chatbot that books appointments",
+      resumen:
+        "How a WhatsApp booking assistant is actually wired to your calendar, and why the reminder is the one message you pay for. Written in Spanish.",
+      href: "/blog/chatbot-whatsapp-agendar-citas",
+    },
+    {
+      etiqueta: "WhatsApp · 7 min",
+      titulo: "WhatsApp Business API: what it really costs",
+      resumen:
+        "There is no single price, there are four bills. Which is which, and what to ask to compare quotes. Written in Spanish.",
+      href: "/blog/whatsapp-business-api-precio",
+    },
+    {
+      etiqueta: "WhatsApp · 6 min",
+      titulo: "Automatic reply examples for WhatsApp Business",
+      resumen:
+        "Ready-to-copy away, greeting and quick-reply texts for service businesses. Written in Spanish.",
+      href: "/blog/ejemplos-respuestas-automaticas-whatsapp",
+    },
+    {
+      etiqueta: "WhatsApp · 8 min",
       titulo: "A free WhatsApp chatbot: how far it gets you",
       resumen:
         "The three tiers of free, and what actually costs money. Written in Spanish: the English and German versions of the site are no longer maintained.",

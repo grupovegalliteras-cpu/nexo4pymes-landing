@@ -42,6 +42,21 @@ export function GET() {
 
   const articulos: [string, string, string][] = [
     [
+      "/blog/chatbot-whatsapp-agendar-citas",
+      "Chatbot de WhatsApp para agendar citas: cómo funciona",
+      "qué tiene que hacer un asistente para que agendar signifique algo (leer el calendario, ofrecer dos horas concretas, escribir la cita y bloquear el hueco), y por qué el recordatorio del día antes sale fuera de la ventana de 24 horas, necesita plantilla aprobada por Meta y se cobra desde el primero.",
+    ],
+    [
+      "/blog/whatsapp-business-api-precio",
+      "WhatsApp Business API: cuánto cuesta de verdad",
+      "las cuatro facturas de la API (Meta por mensaje, el proveedor que te conecta, el cerebro de IA y el montaje), por qué Meta no cobra por el acceso, cómo funciona la ventana de atención al cliente de 24 horas y qué preguntar para comparar presupuestos.",
+    ],
+    [
+      "/blog/ejemplos-respuestas-automaticas-whatsapp",
+      "Ejemplos de respuestas automáticas para WhatsApp Business",
+      "textos listos para copiar de mensaje de ausencia, bienvenida y respuestas rápidas para negocios de servicios, y por qué los menús con opciones no se pueden hacer con la app de WhatsApp Business.",
+    ],
+    [
       "/blog/chatbot-whatsapp-gratis",
       "Chatbot de WhatsApp gratis: hasta dónde llega sin pagar",
       "los tres escalones de lo gratuito en WhatsApp, por qué la mensajería casi no cuesta (Meta no cobra los mensajes entrantes y da 1.000 mensajes de servicio gratis al mes por número) y qué se paga de verdad.",

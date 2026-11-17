@@ -21,6 +21,27 @@ export const blogHome = {
   publicados: [
     {
       etiqueta: "WhatsApp · 8 min",
+      titulo: "Chatbot de WhatsApp para agendar citas: cómo funciona",
+      resumen:
+        "Cómo se monta una agenda que escribe en tu calendario, por dónde se rompe y por qué el recordatorio de la cita es el único mensaje que se paga.",
+      href: "/blog/chatbot-whatsapp-agendar-citas",
+    },
+    {
+      etiqueta: "WhatsApp · 7 min",
+      titulo: "WhatsApp Business API: cuánto cuesta de verdad",
+      resumen:
+        "No hay un precio, hay cuatro facturas. Cuál es cada una, por qué Meta no cobra el acceso y qué preguntar para comparar presupuestos.",
+      href: "/blog/whatsapp-business-api-precio",
+    },
+    {
+      etiqueta: "WhatsApp · 6 min",
+      titulo: "Ejemplos de respuestas automáticas para WhatsApp Business",
+      resumen:
+        "Textos listos para copiar, por tipo de negocio, y por qué los menús con opciones no se pueden hacer con la app.",
+      href: "/blog/ejemplos-respuestas-automaticas-whatsapp",
+    },
+    {
+      etiqueta: "WhatsApp · 8 min",
       titulo: "Chatbot de WhatsApp gratis: hasta dónde llega sin pagar",
       resumen:
         "Los tres escalones de lo gratuito, por qué la mensajería casi no cuesta —Meta regala 1.000 mensajes de servicio al mes— y qué se paga de verdad.",

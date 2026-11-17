@@ -1,0 +1,175 @@
+import Link from "@/components/i18n/Enlace";
+import { Destacado, Nota, Senales, CtaPost, VolverAlBlog, FechaArticulo } from "@/components/blog/Bloques";
+import { esquemaArticulo, grafoPagina } from "@/lib/esquema";
+import { marca } from "@/content/marca";
+import { fechaPublicacion, fechaRevision } from "@/content/articulos";
+import { waLink } from "@/lib/whatsapp";
+import { PLANES } from "@/content/producto";
+
+<nav aria-label="Ruta de navegación" className="font-mono text-[11px] uppercase tracking-[0.12em] text-fg-3">
+  <Link href="/" className="text-brand">Inicio</Link> › <Link href="/blog" className="text-brand">Blog</Link> › Agendar citas por WhatsApp
+</nav>
+
+<div className="mt-6 font-mono text-[11px] uppercase tracking-[0.14em] text-brand">WhatsApp · 8 min de lectura</div>
+
+<FechaArticulo ruta="/blog/chatbot-whatsapp-agendar-citas" />
+
+# Chatbot de WhatsApp para agendar citas: cómo funciona
+
+<div className="mt-6 border-l-2 border-brand pl-5 text-[18px] leading-relaxed text-fg">
+  Contestar es la parte fácil. Lo difícil es que el mensaje acabe convertido en una hora
+  reservada en tu calendario, sin que tú la toques y sin que se te solapen dos visitas. Aquí
+  está cómo se monta de verdad, por dónde se rompe, y **cuál es el único mensaje de todo el
+  proceso que te van a cobrar**.
+</div>
+
+## La diferencia entre contestar y agendar
+
+Un bot que contesta «claro, dime qué día te viene bien» no te ha quitado trabajo: te ha
+quitado el saludo. Sigues siendo tú quien mira el calendario, propone, espera, apunta y
+confirma.
+
+Para que agendar signifique algo, el asistente tiene que hacer cuatro cosas seguidas sin
+preguntarte:
+
+<Senales items={[
+  { fuerte: "Leer tu calendario de verdad.", texto: "No una lista de horarios teóricos: los huecos que quedan hoy, con lo que ya tienes puesto." },
+  { fuerte: "Ofrecer poco.", texto: "Dos o tres horas concretas. «Cuándo te viene bien» abre una negociación de seis mensajes." },
+  { fuerte: "Escribir la cita.", texto: "En el mismo calendario que miras tú, con el nombre, el teléfono, la dirección y qué pasa." },
+  { fuerte: "Bloquear ese hueco al instante.", texto: "Antes de contestar al siguiente, o acabas con dos clientes a las 10:00 del martes." },
+]}/>
+
+Si falta la cuarta, lo que tienes no es una agenda: es un formulario con buenos modales.
+
+## El hueco: de dónde sale
+
+Casi todo el mundo conecta Google Calendar, y es lo razonable: ya lo tienes, lo lleva el
+móvil y lo ve tu equipo. También funciona con Outlook o con la agenda de tu software de
+gestión, si tiene por dónde entrar.
+
+Lo importante no es cuál, es que **haya un solo calendario que mande**. El día que la agenda
+de verdad está en una libreta y el bot escribe en Google, tienes dos agendas y ninguna
+fiable. Esto es, con diferencia, el motivo número uno por el que estos montajes fracasan, y
+no tiene nada que ver con la tecnología.
+
+Y hay dos ajustes que parecen detalles y no lo son:
+
+- **El tiempo entre visitas.** Si das una cita a las 10:00 en Andratx y otra a las 11:00 en
+  Manacor, el asistente ha hecho su trabajo y tú no vas a llegar. Hay que decirle cuánto
+  dura cada tipo de visita y cuánto se tarda en cruzar la isla.
+- **Lo que no es ofertable.** La comida, el día que facturas, la mañana del viernes que
+  reservas para el taller. Si no está bloqueado en el calendario, se vende.
+
+## El recordatorio: el único mensaje que cuesta dinero
+
+Aquí está el dato que no verás en casi ningún artículo sobre esto, y conviene saberlo antes
+de que te llegue la primera factura.
+
+<Destacado titulo="Recordar la cita no entra en lo gratuito">
+  Meta solo deja mandar mensajes libres dentro de la **ventana de atención al cliente**: 24
+  horas que se abren cuando el cliente te escribe y se reinician con cada mensaje suyo. Todo
+  lo que tu asistente contesta mientras hablan va por ahí, en la categoría «servicio», y los
+  primeros 1.000 al mes por número son gratis.
+
+  El recordatorio de la cita de mañana llega, por definición, cuando esa ventana ya está
+  cerrada. **Fuera de la ventana solo se puede escribir con una plantilla aprobada por Meta**,
+  que va en la categoría «utilidad» y **se cobra desde el primero**. No hay tramo gratuito.
+</Destacado>
+
+Dicho en claro: atender a cien personas al mes te puede salir a cero, y recordarles la cita
+a las cien, no. Sigue siendo barato —son céntimos por mensaje—, pero es la única partida del
+montaje que crece con tus clientes, y es la que hay que mirar si alguien te presenta una
+factura que no cuadra.
+
+<Nota>
+  <p>
+    **Comprobado el 17 de noviembre de 2026** en la documentación de precios de la plataforma
+    de WhatsApp Business de Meta. Las tarifas se publican por país y por moneda, y Meta solo
+    puede cambiarlas el primer día de un trimestre avisando con un mes de antelación, así que
+    cualquier cifra de céntimos que leas por ahí es una foto de un día concreto: mira la
+    tarifa vigente antes de presupuestar.
+  </p>
+</Nota>
+
+Lo que sí tienes que exigir es que las plantillas estén **aprobadas y a tu nombre**. Una
+plantilla la revisa Meta antes de dejarte usarla, y si quien te monta el sistema las tiene
+en su cuenta, el día que te vayas te quedas sin ellas.
+
+## Por dónde se rompe de verdad
+
+Las cuatro cosas que se ven en cuanto el sistema lleva un mes funcionando:
+
+<Senales items={[
+  { fuerte: "«¿Y el martes por la tarde?»", texto: "El cliente nunca coge una de las dos opciones. El asistente tiene que saber volver a mirar y ofrecer otra, no repetir el menú." },
+  { fuerte: "Anular y cambiar.", texto: "Es la mitad del trabajo de una agenda y la mitad de los bots no lo hacen. Si no libera el hueco, el hueco se pierde." },
+  { fuerte: "La urgencia no se agenda.", texto: "Una fuga a las 23:00 no quiere el jueves a las 11:00. Tiene que haber un camino que se salte la agenda y te llame." },
+  { fuerte: "Los audios.", texto: "Media clientela manda notas de voz. Si el asistente no las transcribe, la agenda se para justo donde más gente hay." },
+]}/>
+
+## Lo que esto cambia en el dinero
+
+No es la cita que apunta: es la que no se pierde. En un negocio de servicios, un mensaje que
+entra a las nueve de la noche y se contesta a las once de la mañana siguiente ya suele estar
+muerto, porque quien lo mandó escribió a tres sitios.
+
+Y hay una segunda parte que casi nadie monta y es donde está el dinero más fácil: **el que
+pidió hora y no confirmó**. Perseguir a ese, a los tres días y a los siete, sin dar la noche
+ni el domingo, recupera visitas que ya estaban pagadas en atención y que simplemente se
+cayeron.
+
+## En resumen
+
+<Senales items={[
+  { fuerte: "Agendar ≠ contestar.", texto: "Si no escribe en el calendario y bloquea el hueco, no te ha quitado trabajo." },
+  { fuerte: "Un solo calendario manda.", texto: "El fallo más común no es técnico: es tener la agenda buena en otro sitio." },
+  { fuerte: "Ofrece dos horas, no «cuándo quieres».", texto: "La pregunta abierta alarga la conversación y pierde la cita." },
+  { fuerte: "El recordatorio se paga.", texto: "Va fuera de la ventana de 24 h, necesita plantilla aprobada y no tiene tramo gratuito." },
+  { fuerte: "Exige las plantillas y el número a tu nombre.", texto: "Es lo que decide si puedes cambiar de proveedor o no." },
+]}/>
+
+El plan con el que hacemos esto es {PLANES[1].nombre}: {PLANES[1].precio} € al mes más IVA y
+un alta de {PLANES[1].alta} €, con los precios{" "}
+<Link href="/#precios" className="text-brand">publicados en la portada</Link>. Si lo que
+quieres es solo que alguien conteste y recoja el aviso, el de abajo cuesta{" "}
+{PLANES[0].precio} € y probablemente te sobre.
+
+Y si antes de nada quieres saber qué parte de esto es gratis, está en{" "}
+<Link href="/blog/chatbot-whatsapp-gratis" className="text-brand">chatbot de WhatsApp gratis</Link>;
+si lo que te preocupa es la factura de Meta,{" "}
+<Link href="/blog/whatsapp-business-api-precio" className="text-brand">aquí desglosamos qué cuesta la API</Link>.
+
+<CtaPost
+  titulo="Cuéntanos cómo llevas hoy la agenda"
+  boton="Escribirnos por WhatsApp"
+  href={waLink("GENERAL")}
+  externo
+>
+  <p>
+    Si nos dices en qué calendario apuntas, cuánto dura una visita típica y cuánto tardas en
+    cruzar tu zona, te decimos si esto te encaja y qué parte no te hace falta.
+  </p>
+  <p>
+    Si tu agenda cabe en la cabeza, te lo diremos también.
+  </p>
+</CtaPost>
+
+<VolverAlBlog />
+
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify(
+      grafoPagina([
+        esquemaArticulo({
+          lang: "es",
+          titulo: "Chatbot de WhatsApp para agendar citas: cómo funciona",
+          descripcion:
+            "Cómo se monta una agenda por WhatsApp que escribe en tu calendario, por dónde se rompe y por qué el recordatorio de la cita es el único mensaje que se paga.",
+          url: `${marca.dominio}/blog/chatbot-whatsapp-agendar-citas`,
+          fecha: fechaPublicacion("/blog/chatbot-whatsapp-agendar-citas"),
+          actualizado: fechaRevision("/blog/chatbot-whatsapp-agendar-citas"),
+        }),
+      ]),
+    ),
+  }}
+/>

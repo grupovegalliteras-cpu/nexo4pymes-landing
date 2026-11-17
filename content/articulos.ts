@@ -48,6 +48,29 @@ export type Articulo = {
 };
 
 export const ARTICULOS: Articulo[] = [
+  /* 17/11/2026 — LA SEGUNDA TANDA DE WHATSAPP. Se vuelve a medir el
+     autocompletado una semana después (demanda-agente-ia-2026-11-17)
+     y sale calcado: 674 consultas, las mismas, con una sola entrada
+     y una sola salida. Así que la lectura del día 10 aguanta y se
+     sigue por donde estaba.
+
+     - «agendar citas» es el racimo que coincide con el plan Agenda:
+       agendar citas, agendamento, reservas, recordatorios, google
+       calendar. Pequeño pero sin nadie atacándolo de frente.
+     - «whatsapp api precio» es la consulta con más intención de
+       compra del nicho, y lleva «precio españa» dentro.
+     - «ejemplos de respuestas automáticas» es la cola larga del
+       artículo del día 10: la única parte de su racimo que aquel no
+       respondía.
+
+     DESCARTADO A PROPÓSITO: «asistente virtual whatsapp», que tiene
+     96 consultas y parece el segundo mayor del nicho. Al abrirlo son
+     casi todas navegación de marca —BBVA, Movistar, Bancolombia,
+     IMSS, Renaper, Claro— de gente buscando el bot de OTRA empresa, y
+     de LatAm. Misma trampa que «inteligencia artificial para pymes». */
+  { ruta: "/blog/chatbot-whatsapp-agendar-citas", publicado: "2026-11-17" },
+  { ruta: "/blog/whatsapp-business-api-precio", publicado: "2026-11-17" },
+  { ruta: "/blog/ejemplos-respuestas-automaticas-whatsapp", publicado: "2026-11-17" },
   /* 10/11/2026 — LOS TRES DE WHATSAPP. Salen de medir el
      autocompletado de Google el mismo día: de 674 consultas del
      nicho, 415 llevan la palabra «whatsapp». La demanda no está en

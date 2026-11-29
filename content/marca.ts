@@ -96,12 +96,6 @@ export const marca = {
      para tenerlo en un sitio y que no se pierda. */
   googleResenas: "https://g.page/r/CT89e7SgNiJtECE/review",
 
-  /* CENTRALAVISOS — producto propio con landing aparte.
-     A 19 de septiembre de 2026 centralavisos.com todavía no resuelve,
-     así que se enlaza el despliegue de Vercel.
-     TODO(HUMANO): cuando el dominio esté publicado, cambiar esta línea
-     y ya está: la web entera enlaza desde aquí. */
-  centralAvisos: "https://landing-central-avisos.vercel.app/",
   razonSocial: "Nexo4Pymes S.L. (en constitución)",
   localidad: "Mallorca",
   region: "Illes Balears",

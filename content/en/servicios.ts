@@ -17,7 +17,6 @@ export const heroServicios = {
   cta: "Message us on WhatsApp",
   indice: [
     { href: "#servicios", texto: "What we build" },
-    { href: "#central-avisos", texto: "CentralAvisos" },
     { href: "#metodo", texto: "How we work" },
     { href: "#caso", texto: "Why diagnosis comes first" },
     { href: "#como-empezar", texto: "How to start" },
@@ -162,16 +161,6 @@ export const comoEmpezar = {
     fuerte: "And if you don't continue:",
     texto: "the diagnosis document is still yours, with the full analysis and the roadmap. You can carry it out yourselves or take it to whoever you like.",
   },
-};
-
-export const avisosServicios = {
-  categoria: "Our own product · in partnership with Multiservicios Mallorca",
-  titular: "And one thing that's already built: CentralAvisos",
-  parrafo:
-    "Everything above is custom-built and starts with a diagnosis. CentralAvisos doesn't: it's our own product and it already works. It collects your calls, WhatsApp messages, emails and website form, and sorts them by urgency on a dashboard that both the office and the technicians can see.",
-  nota: "If that's exactly what you're missing, no diagnosis or project needed: you sign up and it's up and running.",
-  ctaPrincipal: "Send us AVISOS on WhatsApp",
-  ctaSecundario: "See how it works",
 };
 
 export const faqServicios = [

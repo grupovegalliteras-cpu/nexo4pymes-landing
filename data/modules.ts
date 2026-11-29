@@ -30,7 +30,7 @@ export const GRUPOS: Record<ModuleGroup, { nombre: string; lema: string }> = {
 
 export const MODULOS: Modulo[] = [
   // A. Captación y atención al cliente
-  { id: "central-avisos", nombre: "Central Avisos", descripcion: "Llamadas grabadas y transcritas, WhatsApp, email y web en una sola bandeja. La IA clasifica tipo, urgencia y cliente, y crea la orden de trabajo en un clic.", grupo: "captacion", estado: "disponible", sectores: "todos", icono: "PhoneIncoming", destacado: true },
+  { id: "bandeja-avisos", nombre: "Bandeja de avisos", descripcion: "Llamadas grabadas y transcritas, WhatsApp, email y web en una sola bandeja. La IA clasifica tipo, urgencia y cliente, y crea la orden de trabajo en un clic.", grupo: "captacion", estado: "disponible", sectores: "todos", icono: "PhoneIncoming", destacado: true },
   { id: "asistente-atencion", nombre: "Asistente de atención con IA", descripcion: "Responde las preguntas frecuentes por WhatsApp o web a cualquier hora, recoge los datos del aviso y pasa a una persona cuando hace falta.", grupo: "captacion", estado: "disponible", sectores: "todos", icono: "MessagesSquare" },
   { id: "web-reservas", nombre: "Web y reservas online", descripcion: "Web corporativa, formulario de presupuesto y calendario de citas conectado con la planificación.", grupo: "captacion", estado: "disponible", sectores: "todos", icono: "Globe" },
   { id: "recordatorios", nombre: "Avisos automáticos al cliente", descripcion: "Confirmación de visita, aviso de «el técnico va de camino» y encuesta al terminar.", grupo: "captacion", estado: "disponible", sectores: "todos", icono: "BellRing" },

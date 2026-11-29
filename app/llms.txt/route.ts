@@ -92,11 +92,6 @@ export function GET() {
       "el calendario de aplicación, qué cambia en la facturación y qué hay que tener listo.",
     ],
     [
-      "/blog/centralizar-avisos-llamadas-whatsapp-mallorca",
-      "Centralizar avisos: llamadas y WhatsApp en un solo sitio",
-      "por qué se pierden los avisos cuando entran por cuatro canales y cómo se ordenan.",
-    ],
-    [
       "/blog/automatizar-presupuestos-pymes-mallorca",
       "Automatizar presupuestos en una pyme",
       "dónde se atasca un presupuesto y qué parte del proceso conviene automatizar y cuál no.",

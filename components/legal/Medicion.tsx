@@ -14,8 +14,7 @@ import { evento, guardarAtribucion } from "@/lib/medicion";
 
    UN SOLO ESCUCHADOR DELEGADO, y no un onClick en cada botón.
    Los enlaces de WhatsApp están repartidos por cabecera, hero,
-   cierre, barra flotante, pie, /contacto, /servicios, /nosotros y
-   el bloque de CentralAvisos. Poner un manejador en cada uno
+   cierre, barra flotante, pie, /contacto, /servicios y /nosotros. Poner un manejador en cada uno
    significaría tocar diez componentes y, lo que es peor, que el
    próximo enlace que alguien añada no se mida y nadie se entere.
 

@@ -100,7 +100,6 @@ export const ARTICULOS: Articulo[] = [
      escrita. Ver content/jornada-estado.ts. */
   { ruta: "/blog/control-horario-obligatorio-mallorca", publicado: "2026-10-14", actualizado: "2026-11-04" },
   { ruta: "/blog/verifactu-empresas-servicios-mallorca", publicado: "2026-10-14" },
-  { ruta: "/blog/centralizar-avisos-llamadas-whatsapp-mallorca", publicado: "2026-10-09" },
   { ruta: "/blog/automatizar-presupuestos-pymes-mallorca", publicado: "2026-10-09" },
   /* El primero de todos. Lo que pasó el 28/09 fue la reforma de
      idiomas y lo del 09/10 un cambio de forma: ninguno de los dos

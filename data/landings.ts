@@ -13,10 +13,10 @@ import { MODULOS } from "./modules";
    solo autocompleta lo que mucha gente escribe, así que una consulta
    sin sugerencias es una consulta que nadie hace.
 
-   QUÉ SALIÓ. Doce módulos dieron CERO sugerencias: central-avisos,
+   QUÉ SALIÓ. Doce módulos dieron CERO sugerencias: bandeja-avisos,
    web-reservas, recordatorios, multi-centro, planificacion, informes,
    recurrente, cobros, gastos, rentabilidad, informes-automaticos y
-   conexiones. Entre ellos Central Avisos, que es el producto estrella.
+   conexiones. Entre ellos la bandeja de avisos, que era el módulo estrella.
    No es que el producto sea flojo: es que nadie busca "gestión de
    avisos". Esos módulos se venden DENTRO de estas páginas, no con una
    página que se llame como ellos.
@@ -73,7 +73,7 @@ export const LANDINGS = [
   { slug: "control-horario", modulo: "fichaje", consulta: "control horario", senal: 215, articulo: "/blog/control-horario-obligatorio-mallorca" },
   { slug: "partes-de-trabajo", modulo: "trabajos", consulta: "partes de trabajo app", senal: 169, articulo: "/blog/partes-de-trabajo-movil-mallorca" },
   { slug: "presupuestos", modulo: "presupuestos", consulta: "software presupuestos", senal: 10, articulo: "/blog/automatizar-presupuestos-pymes-mallorca" },
-  { slug: "chatbot-whatsapp", modulo: "asistente-atencion", consulta: "chatbot WhatsApp Business", senal: 10, articulo: "/blog/centralizar-avisos-llamadas-whatsapp-mallorca" },
+  { slug: "chatbot-whatsapp", modulo: "asistente-atencion", consulta: "chatbot WhatsApp Business", senal: 10, articulo: "/blog/respuestas-automaticas-whatsapp-business" },
 ] as const satisfies readonly Landing[];
 
 export type LandingSlug = (typeof LANDINGS)[number]["slug"];

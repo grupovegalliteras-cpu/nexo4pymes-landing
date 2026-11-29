@@ -99,7 +99,7 @@ export const useDemo = create<DemoState>()(
         const t = setTimeout(() => {
           set((s) => ({
             avisos: s.avisos.map((x) => (x.id === a.id ? { ...x, enDirecto: false } : x)),
-            notifs: [notif("panel", tradf("Aviso {0}: {1}", a.urgencia === "alta" ? trad("urgente") : trad("nuevo"), trad(a.tipo)), a.resumen, "aviso", "central-avisos"), ...s.notifs],
+            notifs: [notif("panel", tradf("Aviso {0}: {1}", a.urgencia === "alta" ? trad("urgente") : trad("nuevo"), trad(a.tipo)), a.resumen, "aviso", "bandeja-avisos"), ...s.notifs],
             lastChange: { ids: [a.id], ts: Date.now() },
           }));
           liveTimers.delete(a.id);
@@ -406,7 +406,7 @@ export const useDemo = create<DemoState>()(
           };
           set((st) => ({
             avisos: [a, ...st.avisos],
-            notifs: [notif("panel", canal === "web" ? "Solicitud desde la web" : "Aviso recogido por el asistente", a.resumen, "aviso", "central-avisos"), ...st.notifs],
+            notifs: [notif("panel", canal === "web" ? "Solicitud desde la web" : "Aviso recogido por el asistente", a.resumen, "aviso", "bandeja-avisos"), ...st.notifs],
             activity: [activity(`${canal === "web" ? trad("Formulario web") : trad("Asistente de WhatsApp")}: ${a.contacto}`, "aviso"), ...st.activity].slice(0, 40),
             lastChange: { ids: [a.id], ts: Date.now() },
           }));

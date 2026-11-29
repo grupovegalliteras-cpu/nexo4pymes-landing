@@ -33,8 +33,6 @@ export const MENSAJES = {
      palabra clave, porque quien lo pulsa todavía no ha elegido nada. */
   GENERAL: "Hola, os escribo desde la web de Nexo4Pymes. Me gustaría que me contéis cómo trabajáis.",
 
-  AVISOS: "Hola, quiero saber más de CentralAvisos (AVISOS).",
-
   SOFTWARE: "Hola, quiero software a medida para mi empresa (SOFTWARE).",
 
   DIAGNOSTICO: "Hola, quiero un diagnóstico de procesos (DIAGNÓSTICO).",
@@ -52,7 +50,6 @@ export type ClaveWhatsapp = keyof typeof MENSAJES;
 const MENSAJES_IDIOMA: Record<"en" | "de", Record<ClaveWhatsapp, string>> = {
   en: {
     GENERAL: "Hi, I'm writing from the Nexo4Pymes website. I'd like to hear how you work.",
-    AVISOS: "Hi, I'd like to know more about CentralAvisos (AVISOS).",
     SOFTWARE: "Hi, I'd like custom software for my company (SOFTWARE).",
     DIAGNOSTICO: "Hi, I'd like a process diagnosis (DIAGNÓSTICO).",
     DEMO: "Hi, I'd like to see a demo (DEMO).",
@@ -60,7 +57,6 @@ const MENSAJES_IDIOMA: Record<"en" | "de", Record<ClaveWhatsapp, string>> = {
   },
   de: {
     GENERAL: "Hallo, ich schreibe über die Website von Nexo4Pymes. Ich würde gern erfahren, wie ihr arbeitet.",
-    AVISOS: "Hallo, ich möchte mehr über CentralAvisos erfahren (AVISOS).",
     SOFTWARE: "Hallo, ich möchte individuelle Software für meine Firma (SOFTWARE).",
     DIAGNOSTICO: "Hallo, ich möchte eine Prozessanalyse (DIAGNÓSTICO).",
     DEMO: "Hallo, ich möchte eine Demo sehen (DEMO).",

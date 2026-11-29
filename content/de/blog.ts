@@ -78,13 +78,6 @@ export const blogHome = {
       href: "/blog/verifactu-empresas-servicios-mallorca",
     },
     {
-      etiqueta: "Auftragsannahme · 6 Min.",
-      titulo: "Anrufe, WhatsApp und Kundenanfragen in einem Betrieb auf Mallorca ordnen",
-      resumen:
-        "Die vier Schritte, damit keine Anfrage davon abhängt, dass sich jemand erinnert: erfassen, priorisieren, zuweisen und mit der folgenden Arbeit verbinden.",
-      href: "/blog/centralizar-avisos-llamadas-whatsapp-mallorca",
-    },
-    {
       etiqueta: "Angebote · 6 Min.",
       titulo: "Wie Sie in einem kleinen Betrieb auf Mallorca aufhören, Angebote von Hand zu schreiben",
       resumen:

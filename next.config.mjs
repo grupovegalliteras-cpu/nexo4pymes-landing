@@ -184,6 +184,12 @@ const nextConfig = {
       { source: "/:lang(en|de)/app/:slug*", destination: "/:lang", permanent: true },
       { source: "/:lang(en|de)/app", destination: "/:lang", permanent: true },
 
+      /* El artículo de centralizar avisos se retiró el 29/11/2026: hablaba de un
+         producto que no es de Nexo4Pymes. Estuvo indexado en los tres idiomas, así
+         que va al artículo que mejor cubre la misma búsqueda. */
+      { source: "/blog/centralizar-avisos-llamadas-whatsapp-mallorca", destination: "/blog/respuestas-automaticas-whatsapp-business", permanent: true },
+      { source: "/:lang(en|de)/blog/centralizar-avisos-llamadas-whatsapp-mallorca", destination: "/blog/respuestas-automaticas-whatsapp-business", permanent: true },
+
       // La demo tenía su propia página de privacidad; en la web conjunta manda /legal.
       { source: "/privacidad", destination: "/legal", permanent: true },
     ];

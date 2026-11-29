@@ -24,7 +24,7 @@ const DE_GRUPOS: Record<ModuleGroup, { nombre: string; lema: string }> = {
 };
 
 const EN: T = {
-  "central-avisos": ["Central Avisos", "Recorded and transcribed calls, WhatsApp, email and web in a single inbox. AI sorts each request by type, urgency and customer, and creates the work order in one click."],
+  "bandeja-avisos": ["Request inbox", "Recorded and transcribed calls, WhatsApp, email and web in a single inbox. AI sorts each request by type, urgency and customer, and creates the work order in one click."],
   "asistente-atencion": ["AI customer assistant", "Answers frequent questions on WhatsApp or the web at any hour, collects the request details and hands over to a person when needed."],
   "web-reservas": ["Website and online booking", "Company website, quote request form and appointment calendar connected to your schedule."],
   recordatorios: ["Automatic customer notifications", "Visit confirmation, “the technician is on the way” message and a survey when the job is done."],
@@ -67,7 +67,7 @@ const EN: T = {
 };
 
 const DE: T = {
-  "central-avisos": ["Central Avisos", "Aufgezeichnete und transkribierte Anrufe, WhatsApp, E-Mail und Web in einem Posteingang. Die KI ordnet jede Anfrage nach Art, Dringlichkeit und Kunde und erstellt den Auftrag mit einem Klick."],
+  "bandeja-avisos": ["Anfragen-Posteingang", "Aufgezeichnete und transkribierte Anrufe, WhatsApp, E-Mail und Web in einem Posteingang. Die KI ordnet jede Anfrage nach Art, Dringlichkeit und Kunde und erstellt den Auftrag mit einem Klick."],
   "asistente-atencion": ["KI-Kundenassistent", "Beantwortet häufige Fragen per WhatsApp oder Web rund um die Uhr, nimmt die Daten der Anfrage auf und übergibt bei Bedarf an einen Menschen."],
   "web-reservas": ["Website und Online-Buchung", "Firmenwebsite, Angebotsformular und Terminkalender, verbunden mit der Einsatzplanung."],
   recordatorios: ["Automatische Kundennachrichten", "Terminbestätigung, Hinweis „der Techniker ist unterwegs“ und eine Umfrage nach dem Einsatz."],

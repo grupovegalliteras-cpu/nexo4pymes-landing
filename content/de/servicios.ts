@@ -17,7 +17,6 @@ export const heroServicios = {
   cta: "Schreiben Sie uns auf WhatsApp",
   indice: [
     { href: "#servicios", texto: "Was wir bauen" },
-    { href: "#central-avisos", texto: "CentralAvisos" },
     { href: "#metodo", texto: "So arbeiten wir" },
     { href: "#caso", texto: "Warum zuerst die Analyse" },
     { href: "#como-empezar", texto: "So beginnt es" },
@@ -162,16 +161,6 @@ export const comoEmpezar = {
     fuerte: "Und wenn Sie nicht weitermachen:",
     texto: "Das Analysedokument gehört trotzdem Ihnen, mit der vollständigen Analyse und der Roadmap. Sie können es selbst umsetzen oder damit zu wem auch immer gehen.",
   },
-};
-
-export const avisosServicios = {
-  categoria: "Eigenes Produkt · in Zusammenarbeit mit Multiservicios Mallorca",
-  titular: "Und etwas, das schon fertig ist: CentralAvisos",
-  parrafo:
-    "Alles oben wird individuell gebaut und beginnt mit einer Analyse. CentralAvisos nicht: Es ist unser eigenes Produkt und funktioniert bereits. Es sammelt Ihre Anrufe, WhatsApp-Nachrichten, E-Mails und das Website-Formular und ordnet sie nach Dringlichkeit in einem Dashboard, das Büro und Techniker sehen.",
-  nota: "Wenn Ihnen genau das fehlt, brauchen Sie weder Analyse noch Projekt: buchen, und es läuft.",
-  ctaPrincipal: "Schreiben Sie uns AVISOS auf WhatsApp",
-  ctaSecundario: "So funktioniert es",
 };
 
 export const faqServicios = [

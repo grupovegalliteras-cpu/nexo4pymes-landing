@@ -78,13 +78,6 @@ export const blogHome = {
       href: "/blog/verifactu-empresas-servicios-mallorca",
     },
     {
-      etiqueta: "Enquiries · 6 min",
-      titulo: "How to organise calls, WhatsApp and customer requests in a Mallorca business",
-      resumen:
-        "The four steps so no request depends on somebody remembering it: log it, prioritise it, assign it and connect it to the work that follows.",
-      href: "/blog/centralizar-avisos-llamadas-whatsapp-mallorca",
-    },
-    {
       etiqueta: "Quotes · 6 min",
       titulo: "How to stop writing quotes by hand in a small business in Mallorca",
       resumen:

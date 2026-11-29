@@ -11,9 +11,6 @@ import * as nosotrosDe from "./de/nosotros";
 import * as blogEs from "./blog";
 import * as blogEn from "./en/blog";
 import * as blogDe from "./de/blog";
-import { centralAvisos as avisosEs } from "./inicio";
-import { centralAvisos as avisosEn } from "./en/inicio";
-import { centralAvisos as avisosDe } from "./de/inicio";
 
 /*
   Contenido de los apartados de la web en cada idioma. Los archivos en/ y de/
@@ -27,13 +24,12 @@ type Contenido = {
   contacto: typeof contactoEs;
   nosotros: typeof nosotrosEs;
   blog: typeof blogEs;
-  centralAvisos: typeof avisosEs;
 };
 
 const CONTENIDO: Record<Idioma, Contenido> = {
-  es: { servicios: serviciosEs, contacto: contactoEs, nosotros: nosotrosEs, blog: blogEs, centralAvisos: avisosEs },
-  en: { servicios: serviciosEn, contacto: contactoEn, nosotros: nosotrosEn, blog: blogEn, centralAvisos: avisosEn },
-  de: { servicios: serviciosDe, contacto: contactoDe, nosotros: nosotrosDe, blog: blogDe, centralAvisos: avisosDe },
+  es: { servicios: serviciosEs, contacto: contactoEs, nosotros: nosotrosEs, blog: blogEs },
+  en: { servicios: serviciosEn, contacto: contactoEn, nosotros: nosotrosEn, blog: blogEn },
+  de: { servicios: serviciosDe, contacto: contactoDe, nosotros: nosotrosDe, blog: blogDe },
 };
 
 export function contenido(lang: Idioma): Contenido {

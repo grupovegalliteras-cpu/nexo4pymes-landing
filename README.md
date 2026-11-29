@@ -127,9 +127,11 @@ El rótulo del hero dice «Software a medida para pymes», la línea bajo el
 titular presenta el programa de servicios como *un ejemplo*, y justo
 después va «Qué construimos» con las cuatro piezas, que lee los mismos
 textos que `/servicios` (`content/servicios.ts` y sus traducciones). Ahí
-no se promete «sin licencia» ni «el sistema es vuestro»: es verdad del
-software a medida pero no de CentralAvisos, que es una cuota y sale en la
-misma página. La sección «Un día de trabajo» se quitó porque contaba lo
+no se promete «sin licencia» ni «el sistema es vuestro» de lo que se
+vende por cuota.
+
+**CentralAvisos no es de Nexo4Pymes** (pertenece a Priora Facilities desde
+noviembre de 2026): no se menciona en ninguna parte de esta web. La sección «Un día de trabajo» se quitó porque contaba lo
 mismo que «Así funciona» y «Pruébalo»; el menú «Producto» (`/#recorrido`)
 lleva ahora a «Así funciona».
 

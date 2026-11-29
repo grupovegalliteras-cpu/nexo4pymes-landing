@@ -90,13 +90,6 @@ export const blogHome = {
       href: "/blog/verifactu-empresas-servicios-mallorca",
     },
     {
-      etiqueta: "Avisos y comunicación · 6 min",
-      titulo: "Cómo organizar llamadas, WhatsApp y avisos de clientes en una empresa de Mallorca",
-      resumen:
-        "Los cuatro pasos para que ningún aviso dependa de que alguien se acuerde: registrarlo, priorizarlo, asignarlo y conectarlo con el trabajo que viene después.",
-      href: "/blog/centralizar-avisos-llamadas-whatsapp-mallorca",
-    },
-    {
       etiqueta: "Presupuestos · 6 min",
       titulo: "Cómo dejar de hacer presupuestos a mano en una pyme de Mallorca",
       resumen:

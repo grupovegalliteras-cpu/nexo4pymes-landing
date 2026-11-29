@@ -142,7 +142,7 @@ export function Portada({ lang }: Props) {
                 Pruébalo por WhatsApp
               </a>
               <NextLink
-                href={L("/#precios")}
+                href={L("/agentes-ia#precios")}
                 className="pulsar inline-flex h-12 items-center gap-2 rounded-xl border border-line-strong px-6 text-[15px] font-semibold text-fg transition-colors hover:bg-surface-2"
               >
                 Ver los precios

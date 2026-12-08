@@ -18,7 +18,7 @@ const ESTATICAS = ["/concesia", "/concesia/demo"];
 
 const T = {
   es: {
-    links: [["Cómo funciona", "/agentes#como-funciona"], ["Precios", "/agentes#precios"], ["Ayudas", "/ayudas"], ["Servicios", "/servicios"], ["Nosotros", "/nosotros"], ["Contacto", "/contacto"]],
+    links: [["Cómo funciona", "/agentes#como-funciona"], ["Precios", "/agentes#precios"], ["Servicios", "/servicios"], ["Nosotros", "/nosotros"], ["Contacto", "/contacto"]],
     inicio: "Nexo4Pymes, inicio",
     principal: "Principal",
     abrirDemo: "Abrir la demo",
@@ -34,17 +34,17 @@ const T = {
          Apuntaba a /modulos y /sectores, veintidós páginas que Search
          Console midió en 0 clics comerciales en 90 días y que ya no
          existen. Ahora reparte el peso entre lo que vendemos (las
-         secciones de la portada), la campaña de ayudas y las páginas
+         secciones de la portada) y las páginas
          de obligaciones, que son las únicas informativas que se quedan. */
       ["El empleado de IA", [["Cómo funciona", "/agentes#como-funciona"], ["Qué hace", "/agentes#funciones"], ["Para quién", "/agentes#para-quien"], ["Precios", "/agentes#precios"], ["Preguntas", "/agentes#preguntas"]]],
-      ["Ayudas y obligaciones", [["Hasta 6.000 € del Govern", "/ayudas"], ["Qué obliga por ley", "/obligaciones"], ["VeriFactu: fechas y multas", "/verifactu"], ["Plantilla de registro de jornada", "/plantillas/registro-de-jornada"]]],
+      ["Obligaciones", [["Qué obliga por ley", "/obligaciones"], ["VeriFactu: fechas y multas", "/verifactu"], ["Plantilla de registro de jornada", "/plantillas/registro-de-jornada"]]],
       ["Empresa", [["Servicios", "/servicios"], ["Nosotros", "/nosotros"], ["Blog", "/blog"], ["Contacto", "/contacto"], ["Concesionarios", "/concesia"]]],
     ],
     ficticias: "",
     legal: "Aviso legal, privacidad y cookies",
   },
   en: {
-    links: [["How it works", "/agentes#como-funciona"], ["Pricing", "/agentes#precios"], ["Grants", "/ayudas"], ["Services", "/servicios"], ["About us", "/nosotros"], ["Contact", "/contacto"]],
+    links: [["How it works", "/agentes#como-funciona"], ["Pricing", "/agentes#precios"], ["Services", "/servicios"], ["About us", "/nosotros"], ["Contact", "/contacto"]],
     inicio: "Nexo4Pymes, home",
     principal: "Main",
     abrirDemo: "Open the demo",
@@ -57,14 +57,14 @@ const T = {
     pie: "An AI employee that answers your business WhatsApp: replies, books and follows up. From",
     columnas: [
       ["The AI employee", [["How it works", "/agentes#como-funciona"], ["What it does", "/agentes#funciones"], ["Who it is for", "/agentes#para-quien"], ["Pricing", "/agentes#precios"], ["Questions", "/agentes#preguntas"]]],
-      ["Grants and legal duties", [["Up to EUR 6,000 from the Govern", "/ayudas"], ["What the law requires", "/obligaciones"], ["VeriFactu: dates and fines", "/verifactu"], ["Working-time record template", "/plantillas/registro-de-jornada"]]],
+      ["Legal duties", [["What the law requires", "/obligaciones"], ["VeriFactu: dates and fines", "/verifactu"], ["Working-time record template", "/plantillas/registro-de-jornada"]]],
       ["Company", [["Services", "/servicios"], ["About us", "/nosotros"], ["Blog", "/blog"], ["Contact", "/contacto"], ["Car dealers", "/concesia"]]],
     ],
     ficticias: "",
     legal: "Legal notice, privacy and cookies",
   },
   de: {
-    links: [["So funktioniert es", "/agentes#como-funciona"], ["Preise", "/agentes#precios"], ["Förderung", "/ayudas"], ["Leistungen", "/servicios"], ["Über uns", "/nosotros"], ["Kontakt", "/contacto"]],
+    links: [["So funktioniert es", "/agentes#como-funciona"], ["Preise", "/agentes#precios"], ["Leistungen", "/servicios"], ["Über uns", "/nosotros"], ["Kontakt", "/contacto"]],
     inicio: "Nexo4Pymes, Startseite",
     principal: "Hauptmenü",
     abrirDemo: "Demo öffnen",
@@ -77,7 +77,7 @@ const T = {
     pie: "Ein KI-Mitarbeiter für das WhatsApp Ihres Betriebs: antwortet, bucht Termine und hakt nach. Aus",
     columnas: [
       ["Der KI-Mitarbeiter", [["So funktioniert es", "/agentes#como-funciona"], ["Was er macht", "/agentes#funciones"], ["Für wen", "/agentes#para-quien"], ["Preise", "/agentes#precios"], ["Fragen", "/agentes#preguntas"]]],
-      ["Förderung und Pflichten", [["Bis zu 6.000 € vom Govern", "/ayudas"], ["Was das Gesetz verlangt", "/obligaciones"], ["VeriFactu: Fristen und Bußgelder", "/verifactu"], ["Vorlage zur Arbeitszeiterfassung", "/plantillas/registro-de-jornada"]]],
+      ["Pflichten", [["Was das Gesetz verlangt", "/obligaciones"], ["VeriFactu: Fristen und Bußgelder", "/verifactu"], ["Vorlage zur Arbeitszeiterfassung", "/plantillas/registro-de-jornada"]]],
       ["Unternehmen", [["Leistungen", "/servicios"], ["Über uns", "/nosotros"], ["Blog", "/blog"], ["Kontakt", "/contacto"], ["Autohäuser", "/concesia"]]],
     ],
     ficticias: "",

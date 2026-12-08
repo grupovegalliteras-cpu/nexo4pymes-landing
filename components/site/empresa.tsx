@@ -2,7 +2,6 @@ import NextLink from "next/link";
 import { ContactDock, SiteFooter, SiteNav } from "@/components/site/chrome";
 import { EmpresaEscena } from "@/components/site/empresa-escena";
 import { Revelar } from "@/components/site/revelar";
-import { AYUDA } from "@/content/producto";
 import { marca } from "@/content/marca";
 import { conIdioma, tr, type Idioma } from "@/lib/i18n";
 import { waLink } from "@/lib/whatsapp";
@@ -55,7 +54,6 @@ const T = {
     nav: [
       ["Qué desarrollamos", "/#soluciones"],
       ["Cómo trabajamos", "/#metodo"],
-      ["Ayuda del Govern", "/#ayuda"],
     ],
     sello: "Software a medida para empresas de Baleares",
     h1: "¿Cuántas horas pierde vuestro equipo delante del ordenador?",
@@ -107,18 +105,6 @@ const T = {
       ["Presupuesto por fases", "Alcance y precio cerrados. Se aprueba antes de empezar."],
       ["Funcionando", "Lo instalamos, lo enseñamos al equipo y seguimos cerca."],
     ],
-    ayudaH2: (max: string) => `Hasta ${max} € del Govern para digitalizar vuestra empresa.`,
-    ayudaP:
-      "La convocatoria incluye CRM, inteligencia artificial, automatización de procesos, análisis de datos y marketing digital. Concederla depende del Govern.",
-    ayudaCta: "Preguntar por la ayuda",
-    ayudaWa: "Hola, queremos saber si nos corresponde la ayuda del Govern (AYUDA).",
-    ayudaFilas: (a: { desde: string; hasta: string; min: string; max: string; pct: number }) => [
-      ["Plazo", `Del ${a.desde} al ${a.hasta}, por orden de entrada.`],
-      ["Cubre", `El ${a.pct} % de proyectos de ${a.min} a ${a.max} €.`],
-      ["Quién", "Empresas de Baleares. Quedan fuera comercio y venta de vehículos (CNAE 45, 46 y 47)."],
-      ["Orden", "Primero se pide y después se contrata."],
-    ],
-    ayudaFicha: "Ver la ficha oficial del Govern",
     cierreH2: "Contadnos qué os gustaría dejar de hacer a mano.",
     cierreP: "Un mensaje basta. Os contestamos nosotros y, si encaja, quedamos para una llamada de 15 minutos.",
     cierreCta: "Escribir por WhatsApp",
@@ -136,7 +122,6 @@ const T = {
     nav: [
       ["What we build", "/#soluciones"],
       ["How we work", "/#metodo"],
-      ["Balearic grant", "/#ayuda"],
     ],
     sello: "Custom software for companies in the Balearics",
     h1: "How many hours does your team lose in front of a screen?",
@@ -188,18 +173,6 @@ const T = {
       ["Phased quote", "Fixed scope and price. Approved before we start."],
       ["Up and running", "We install it, train the team and stay close."],
     ],
-    ayudaH2: (max: string) => `Up to €${max} from the Balearic government to digitalise your company.`,
-    ayudaP:
-      "The call covers CRM, artificial intelligence, process automation, data analysis and digital marketing. Granting it is up to the government.",
-    ayudaCta: "Ask about the grant",
-    ayudaWa: "Hi, we'd like to know whether the Balearic grant applies to us (AYUDA).",
-    ayudaFilas: (a: { desde: string; hasta: string; min: string; max: string; pct: number }) => [
-      ["Window", `From ${a.desde} to ${a.hasta}, first come first served.`],
-      ["Covers", `${a.pct} % of projects from €${a.min} to €${a.max}.`],
-      ["Who", "Companies in the Balearics. Retail and vehicle sales are excluded (CNAE 45, 46 and 47)."],
-      ["Order", "You apply first and contract afterwards."],
-    ],
-    ayudaFicha: "See the official government page",
     cierreH2: "Tell us what you'd like to stop doing by hand.",
     cierreP: "One message is enough. We reply ourselves and, if it fits, we book a 15-minute call.",
     cierreCta: "Message us on WhatsApp",
@@ -217,7 +190,6 @@ const T = {
     nav: [
       ["Was wir entwickeln", "/#soluciones"],
       ["So arbeiten wir", "/#metodo"],
-      ["Förderung der Balearen", "/#ayuda"],
     ],
     sello: "Individuelle Software für Betriebe auf den Balearen",
     h1: "Wie viele Stunden verliert Ihr Team vor dem Bildschirm?",
@@ -269,18 +241,6 @@ const T = {
       ["Angebot in Phasen", "Umfang und Preis fest. Freigabe, bevor es losgeht."],
       ["Im Betrieb", "Wir richten es ein, schulen das Team und bleiben erreichbar."],
     ],
-    ayudaH2: (max: string) => `Bis zu ${max} € von der Landesregierung für die Digitalisierung Ihres Betriebs.`,
-    ayudaP:
-      "Die Ausschreibung umfasst CRM, künstliche Intelligenz, Prozessautomatisierung, Datenanalyse und digitales Marketing. Über die Bewilligung entscheidet die Landesregierung.",
-    ayudaCta: "Nach der Förderung fragen",
-    ayudaWa: "Hallo, wir möchten wissen, ob uns die Förderung der Balearen zusteht (AYUDA).",
-    ayudaFilas: (a: { desde: string; hasta: string; min: string; max: string; pct: number }) => [
-      ["Zeitraum", `Vom ${a.desde} bis ${a.hasta}, nach Eingang.`],
-      ["Deckt", `${a.pct} % von Projekten zwischen ${a.min} und ${a.max} €.`],
-      ["Wer", "Betriebe auf den Balearen. Handel und Fahrzeugverkauf sind ausgenommen (CNAE 45, 46 und 47)."],
-      ["Reihenfolge", "Erst beantragen, dann beauftragen."],
-    ],
-    ayudaFicha: "Zum amtlichen Eintrag der Landesregierung",
     cierreH2: "Sagen Sie uns, was Sie nicht mehr von Hand machen wollen.",
     cierreP: "Eine Nachricht genügt. Wir antworten selbst und vereinbaren, wenn es passt, ein 15-Minuten-Gespräch.",
     cierreCta: "Per WhatsApp schreiben",
@@ -296,31 +256,16 @@ const T = {
   },
 };
 
-/** 6000 → «6.000». toLocaleString("es-ES") deja sin punto los números de cuatro cifras. */
-const miles = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
-
 /** «34661922690» → «+34 661 92 26 90». El número vive en marca.whatsapp y solo en un sitio. */
 const telefonoLegible = (n: string) => {
   const m = n.match(/^34(\d{3})(\d{2})(\d{2})(\d{2})$/);
   return m ? `+34 ${m[1]} ${m[2]} ${m[3]} ${m[4]}` : `+${n}`;
 };
 
-/** «2026-12-01» → «1 de diciembre de 2026» en el idioma que toque. */
-const FECHA: Record<Idioma, string> = { es: "es-ES", en: "en-GB", de: "de-DE" };
-const fecha = (iso: string, lang: Idioma) =>
-  new Date(`${iso}T12:00:00Z`).toLocaleDateString(FECHA[lang], { day: "numeric", month: "long", year: "numeric" });
-
 export function Empresa({ lang }: Props) {
   const t = tr(lang, T);
   const wa = waLink("SOFTWARE", undefined, lang);
 
-  const ayuda = {
-    desde: fecha(AYUDA.abre, lang),
-    hasta: fecha(AYUDA.cierra, lang),
-    min: miles(AYUDA.importeMinimo),
-    max: miles(AYUDA.importeMaximo),
-    pct: AYUDA.porcentaje,
-  };
 
   return (
     <div className="empresa">
@@ -531,40 +476,6 @@ export function Empresa({ lang }: Props) {
                 </li>
               ))}
             </ol>
-          </div>
-        </section>
-
-        {/* ---------- LA AYUDA DEL GOVERN ----------
-            Las cifras y las fechas salen de AYUDA (content/producto.ts),
-            que está verificado contra la convocatoria. Aquí no se escribe
-            ni un importe ni un plazo a mano: es dinero público con fecha
-            de cierre, y si la web dice algo que la convocatoria no dice,
-            el cliente se queda sin ayuda. */}
-        <section className="caja" id="ayuda">
-          <div className="ayuda" data-revelar>
-            <div>
-              <h2>{t.ayudaH2(ayuda.max)}</h2>
-              <p>{t.ayudaP}</p>
-              <div className="acciones">
-                <a className="wa" href={waLink("DIAGNOSTICO", t.ayudaWa, lang)} target="_blank" rel="noreferrer">
-                  <IconoWa />
-                  {t.ayudaCta}
-                </a>
-              </div>
-              <p className="nota">
-                <a href={AYUDA.fichaOficial} target="_blank" rel="noreferrer">
-                  {t.ayudaFicha} →
-                </a>
-              </p>
-            </div>
-            <dl>
-              {t.ayudaFilas(ayuda).map(([dt, dd]) => (
-                <div key={dt}>
-                  <dt>{dt}</dt>
-                  <dd>{dd}</dd>
-                </div>
-              ))}
-            </dl>
           </div>
         </section>
 

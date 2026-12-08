@@ -3,7 +3,7 @@ import NextLink from "next/link";
 import { ContactDock, SiteFooter, SiteNav } from "@/components/site/chrome";
 import { Revelar } from "@/components/site/revelar";
 import { ChatDemo, type Mensaje } from "@/components/site/chat-demo";
-import { PLANES, AYUDA, REACTIVACION, entraEnLaAyuda } from "@/content/producto";
+import { PLANES, REACTIVACION } from "@/content/producto";
 import { conIdioma, type Idioma } from "@/lib/i18n";
 import { waLink } from "@/lib/whatsapp";
 import { marca } from "@/content/marca";
@@ -175,27 +175,6 @@ export function Portada({ lang }: Props) {
         </div>
       </section>
 
-      {/* ============== AVISO DE LA AYUDA — LA CAMPAÑA ============== */}
-      <section className="px-5 py-6 sm:px-8">
-        <NextLink
-          href={L("/ayudas")}
-          data-revelar
-          className="mx-auto flex max-w-[1200px] flex-col gap-3 rounded-2xl border border-dashed border-brand/60 bg-brand-soft/40 px-6 py-5 transition-colors hover:bg-brand-soft/60 sm:flex-row sm:items-center sm:justify-between"
-        >
-          <span>
-            <b className="block font-display text-[21px] font-semibold text-fg sm:text-[24px]">
-              Hasta {miles(AYUDA.importeMaximo)} € del Govern, y cubre el {AYUDA.porcentaje} %
-            </b>
-            <span className="mt-1 block text-[14.5px] text-fg-2">
-              Si tu empresa está en Baleares, se pide del {AYUDA.abreTexto} al {AYUDA.cierraTexto}. Va por orden de entrada.
-            </span>
-          </span>
-          <span className="pulsar shrink-0 rounded-xl bg-carmesi px-5 py-3 text-center text-[14.5px] font-semibold text-crema">
-            Ver si te toca
-          </span>
-        </NextLink>
-      </section>
-
       {/* ==================== CINTA DE SECTORES ==================== */}
       <div className="cinta overflow-hidden border-y border-line py-4">
         <p className="mb-3 text-center text-[12.5px] tracking-wide text-fg-3 uppercase">
@@ -309,14 +288,6 @@ export function Portada({ lang }: Props) {
                     </li>
                   ))}
                 </ul>
-                {entraEnLaAyuda(plan) ? (
-                  <p className="mt-5 rounded-xl border border-dashed border-brand/50 px-4 py-3 text-[13.5px] leading-[1.45] text-fg-2">
-                    El primer año de este plan entra en la ayuda del Govern.{" "}
-                    <NextLink href={L("/ayudas")} className="font-medium text-brand underline underline-offset-2">
-                      Cómo se pide
-                    </NextLink>
-                  </p>
-                ) : null}
                 <a
                   href={waLink("GENERAL", undefined, lang)}
                   target="_blank"

@@ -44,7 +44,6 @@ const PAGINAS: { ruta: string; prioridad: number; frecuencia: "monthly" | "yearl
   /* La landing del empleado de IA: la portada de noviembre con dirección propia. */
   { ruta: "/agentes", prioridad: 0.9, frecuencia: "monthly", fecha: "2026-11-29" },
 
-  { ruta: "/ayudas", prioridad: 1, frecuencia: "monthly", fecha: HOY },
 
   /* La página de «qué es un agente de IA». No va a captar en frío:
      va a convencer a quien ya vio el vídeo y viene a comprobar. */

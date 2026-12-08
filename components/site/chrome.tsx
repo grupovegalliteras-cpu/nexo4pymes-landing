@@ -103,11 +103,18 @@ export function waHola(lang: Idioma) {
 export function SiteNav({
   dark = false,
   enlaces,
+  enlacesMovil,
   demo,
   cta,
 }: {
   dark?: boolean;
   enlaces?: readonly (readonly [string, string])[];
+  /* La lista del panel del móvil, cuando no puede ser la misma que la de
+     arriba. En el escritorio caben tres o cuatro anclas y se acabó; en el
+     móvil ese mismo menú es LO ÚNICO que hay para moverse por la web, así
+     que una portada con dos anclas deja el resto del sitio inalcanzable.
+     Sin esto, se usa `enlaces`. */
+  enlacesMovil?: readonly (readonly [string, string])[];
   demo?: string;
   cta?: { texto: string; href: string };
 }) {
@@ -250,13 +257,13 @@ export function SiteNav({
                al cerrarse: mismo camino de ida y de vuelta. */
             transition={{ type: "spring", bounce: 0, duration: 0.3 }}
             style={{ transformOrigin: "calc(100% - 2rem) 2rem" }}
-            className="fixed inset-0 z-50 flex flex-col bg-bg p-4 pb-[max(1rem,env(safe-area-inset-bottom))] lg:hidden"
+            className="fixed inset-0 z-50 flex flex-col bg-bg text-fg p-4 pb-[max(1rem,env(safe-area-inset-bottom))] lg:hidden"
           >
             <div className="flex items-center justify-between">
               <Logo className="h-8" />
               {/* Cerrar NO es navegar: aqui si hay que devolver al
                   usuario a donde estaba leyendo. */}
-              <button onClick={() => setOpen(false)} className="grid size-9 place-items-center" aria-label={t.cerrarMenu}>
+              <button onClick={() => setOpen(false)} className="grid size-9 place-items-center text-fg" aria-label={t.cerrarMenu}>
                 <X className="size-5" />
               </button>
             </div>
@@ -268,25 +275,30 @@ export function SiteNav({
                   como toca. Los externos siguen con <a>, que es lo
                   correcto para salir del sitio. */}
               {enlaces
-                ? [...enlaces, [t.abrirDemo, demo ?? "/demo"] as const].map(([l, h]) =>
+                ? [...(enlacesMovil ?? enlaces), ...(demo ? [[t.abrirDemo, demo] as const] : [])].map(([l, h]) =>
                     h.startsWith("/") ? (
-                      <Link key={h} href={h} onClick={() => { navegando.current = true; setOpen(false); }} className="rounded-xl px-3 py-2.5 font-display text-[22px] font-semibold">
+                      <Link key={h} href={h} onClick={() => { navegando.current = true; setOpen(false); }} className="rounded-xl px-3 py-2.5 font-display text-[22px] font-semibold text-fg">
                         {l}
                       </Link>
                     ) : (
-                      <a key={h} href={h} onClick={() => { navegando.current = true; setOpen(false); }} className="rounded-xl px-3 py-2.5 font-display text-[22px] font-semibold">
+                      <a key={h} href={h} onClick={() => { navegando.current = true; setOpen(false); }} className="rounded-xl px-3 py-2.5 font-display text-[22px] font-semibold text-fg">
                         {l}
                       </a>
                     ),
                   )
                 : t.links.map(([l, h]) => (
-                    <Link key={h} href={h} onClick={() => { navegando.current = true; setOpen(false); }} className="rounded-xl px-3 py-2.5 font-display text-[22px] font-semibold">
+                    <Link key={h} href={h} onClick={() => { navegando.current = true; setOpen(false); }} className="rounded-xl px-3 py-2.5 font-display text-[22px] font-semibold text-fg">
                       {l}
                     </Link>
                   ))}
             </nav>
             <div className="grid shrink-0 gap-3 pt-3">
-              {!enlaces && <SelectorIdioma tono="tema" largo className="mx-auto" />}
+              {/* SIEMPRE, también en las páginas que pasan `enlaces`.
+                  Estaba detrás de un `!enlaces` y el resultado era que en
+                  la portada y en /contacto no se podía cambiar de idioma
+                  desde el móvil: el selector del escritorio se esconde a
+                  partir de lg y aquí no salía nada que lo sustituyera. */}
+              <SelectorIdioma tono="tema" largo className="mx-auto" />
               <a href={cta?.href ?? whatsappLink(waHola(lang))} target="_blank" rel="noreferrer" className="vibrar flex h-14 items-center justify-center gap-2 rounded-2xl bg-carmesi text-[16px] font-semibold text-crema">
                 <MessageCircle className="size-5" /> {t.escribenos}
               </a>
@@ -342,7 +354,7 @@ export function ContactDock({ demoHref = "", mensaje }: { demoHref?: string; men
             animate={{ y: 0 }}
             exit={{ y: "110%" }}
             transition={{ type: "spring", bounce: 0.15, duration: 0.45 }}
-            className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-bg/90 px-3 pt-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))] backdrop-blur-xl lg:hidden"
+            className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-bg text-fg px-3 pt-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))] backdrop-blur-xl supports-[backdrop-filter:blur(0px)]:bg-bg/90 lg:hidden"
           >
             <div className="mx-auto flex max-w-md gap-2">
               {/* Solo Concesia trae demo propia (un HTML aparte, ver ESTATICAS).

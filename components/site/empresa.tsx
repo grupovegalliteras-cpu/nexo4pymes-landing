@@ -55,6 +55,14 @@ const T = {
       ["Qué desarrollamos", "/#soluciones"],
       ["Cómo trabajamos", "/#metodo"],
     ],
+    navMovil: [
+      ["Qué desarrollamos", "/#soluciones"],
+      ["Cómo trabajamos", "/#metodo"],
+      ["El asistente de WhatsApp", "/agentes"],
+      ["Servicios", "/servicios"],
+      ["Nosotros", "/nosotros"],
+      ["Contacto", "/contacto"],
+    ],
     sello: "Software a medida para empresas de Baleares",
     h1: "¿Cuántas horas pierde vuestro equipo delante del ordenador?",
     subA: "Copiar pedidos, hacer presupuestos, contestar mensajes, cuadrar horas. ",
@@ -123,6 +131,14 @@ const T = {
       ["What we build", "/#soluciones"],
       ["How we work", "/#metodo"],
     ],
+    navMovil: [
+      ["What we build", "/#soluciones"],
+      ["How we work", "/#metodo"],
+      ["The WhatsApp assistant", "/agentes"],
+      ["Services", "/servicios"],
+      ["About us", "/nosotros"],
+      ["Contact", "/contacto"],
+    ],
     sello: "Custom software for companies in the Balearics",
     h1: "How many hours does your team lose in front of a screen?",
     subA: "Copying orders, writing quotes, answering messages, adding up hours. ",
@@ -190,6 +206,14 @@ const T = {
     nav: [
       ["Was wir entwickeln", "/#soluciones"],
       ["So arbeiten wir", "/#metodo"],
+    ],
+    navMovil: [
+      ["Was wir entwickeln", "/#soluciones"],
+      ["So arbeiten wir", "/#metodo"],
+      ["Der WhatsApp-Assistent", "/agentes"],
+      ["Leistungen", "/servicios"],
+      ["Über uns", "/nosotros"],
+      ["Kontakt", "/contacto"],
     ],
     sello: "Individuelle Software für Betriebe auf den Balearen",
     h1: "Wie viele Stunden verliert Ihr Team vor dem Bildschirm?",
@@ -270,6 +294,7 @@ export function Empresa({ lang }: Props) {
   return (
     <div className="empresa">
       <SiteNav dark enlaces={t.nav.map(([texto, href]) => [texto, href] as const)}
+        enlacesMovil={t.navMovil.map(([texto, href]) => [texto, href] as const)}
         cta={{ texto: t.ctaNav, href: waLink("DIAGNOSTICO", undefined, lang) }} />
       <Revelar />
 

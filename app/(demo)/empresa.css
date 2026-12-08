@@ -35,6 +35,16 @@
   --wa-tinta: #04240f;
 
   background: var(--fondo);
+}
+
+/* EL COLOR DE TEXTO VA EN <main>, NO EN .empresa, Y ES UN ARREGLO.
+   Estaba en .empresa, que envuelve también la cabecera, el pie y la
+   barra de contacto. Esos tres son del sistema de diseño claro, así
+   que el panel del menú móvil salía con fondo crema y el texto casi
+   blanco que heredaba de aquí: ilegible en el iPhone. Las variables
+   se quedan arriba, para que las piezas de esta página las usen; lo
+   que se hereda, no. */
+.empresa > main {
   color: var(--texto);
   font-size: 17px;
   line-height: 1.55;

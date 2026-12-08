@@ -2,6 +2,7 @@
 @import "./tema-web.css";
 @import "./deeptech.css";
 @import "./portada.css";
+@import "./empresa.css";
 
 @source inline("{bg,text,border}-{brand,ok,warn,bad,ai,info,sun,fg-3}");
 @source inline("bg-{brand,ok,warn,bad,ai,info,sun}-soft");

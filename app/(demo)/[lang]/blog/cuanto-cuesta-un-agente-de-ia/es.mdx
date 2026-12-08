@@ -4,7 +4,7 @@ import { esquemaArticulo, grafoPagina } from "@/lib/esquema";
 import { marca } from "@/content/marca";
 import { fechaPublicacion, fechaRevision } from "@/content/articulos";
 import { waLink } from "@/lib/whatsapp";
-import { PLANES, AYUDA } from "@/content/producto";
+import { PLANES } from "@/content/producto";
 
 <nav aria-label="Ruta de navegación" className="font-mono text-[11px] uppercase tracking-[0.12em] text-fg-3">
   <Link href="/" className="text-brand">Inicio</Link> › <Link href="/blog" className="text-brand">Blog</Link> › Cuánto cuesta un agente de IA
@@ -148,18 +148,7 @@ Están publicados y no hay otra tarifa debajo:
 - **{PLANES[2].nombre}, {PLANES[2].precio} € al mes**, con alta de {PLANES[2].alta} € y {PLANES[2].conversaciones.toLocaleString("es-ES")} conversaciones. Suma fichaje, captura de tickets y seguimiento de presupuestos.
 
 Todos sin permanencia, con el consumo incluido y con 14 días gratis. Lo que ves en{" "}
-<Link href="/#precios" className="text-brand">la página de precios</Link> es lo que se paga.
-
-## Y si tu empresa está en Baleares, puede costarte cero
-
-El Govern de les Illes Balears tiene abierta una línia de ayudas que cubre hasta el{" "}
-{AYUDA.porcentaje} % de un proyecto de digitalización, de {AYUDA.importeMinimo.toLocaleString("es-ES")} a{" "}
-{AYUDA.importeMaximo.toLocaleString("es-ES")} € por empresa, y la convocatoria nombra
-expresamente implantar inteligencia artificial y CRM entre lo que paga.
-
-Se pide del {AYUDA.abreTexto} al {AYUDA.cierraTexto} y va por orden de entrada. Lo hemos
-explicado entero, con sus exclusiones, en{" "}
-<Link href="/ayudas" className="text-brand">la página de ayudas</Link>.
+<Link href="/agentes#precios" className="text-brand">la página de precios</Link> es lo que se paga.
 
 <CtaPost
   titulo="¿Te salen los números o no te salen?"

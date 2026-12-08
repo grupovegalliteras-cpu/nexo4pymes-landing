@@ -41,7 +41,9 @@ const PAGINAS: { ruta: string; prioridad: number; frecuencia: "monthly" | "yearl
   /* LA CAMPAÑA. Prioridad 1 hasta el 5 de enero de 2027: es la única
      página del sitio con fecha de caducidad y la que sostiene la
      publicidad de diciembre. Cuando cierre el plazo, baja a 0.6. */
-  { ruta: "/ayudas", prioridad: 1, frecuencia: "monthly", fecha: HOY },
+  /* La landing del empleado de IA: la portada de noviembre con dirección propia. */
+  { ruta: "/agentes", prioridad: 0.9, frecuencia: "monthly", fecha: "2026-11-29" },
+
 
   /* La página de «qué es un agente de IA». No va a captar en frío:
      va a convencer a quien ya vio el vídeo y viene a comprobar. */

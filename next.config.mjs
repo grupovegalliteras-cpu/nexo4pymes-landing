@@ -95,6 +95,27 @@ const nextConfig = {
       { source: "/es", destination: "/", permanent: true },
       { source: "/es/:path*", destination: "/:path*", permanent: true },
 
+      /* 08/12/2026 — /agentes-ia PASA A LLAMARSE /agentes.
+         La dirección estuvo publicada desde el 29/11, enlazada desde el
+         menú, el pie y cinco artículos, y Google ya la había rastreado.
+         El 301 traslada lo que tuviera ganado y evita el 404 a quien la
+         tenga guardada. No se borra aunque parezca que no sirve. */
+      { source: "/agentes-ia", destination: "/agentes", permanent: true },
+      { source: "/en/agentes-ia", destination: "/en/agentes", permanent: true },
+      { source: "/de/agentes-ia", destination: "/de/agentes", permanent: true },
+
+      /* 08/12/2026 — SE RETIRA /AYUDAS.
+         La convocatoria del Govern se ha quedado sin plazo. Una página
+         de ayudas caducada que sigue diciendo «pídela ya» quema la
+         marca y nos pone a vender dinero público que ya no hay. La
+         página estaba indexada, así que 301 a la portada, que es donde
+         se explica lo mismo que venía a buscar quien llegaba aquí.
+         EL CONTENIDO NO SE HA PERDIDO: está en el historial de git. Si
+         sale la convocatoria de 2028, se recupera y se quita este 301. */
+      { source: "/ayudas", destination: "/", permanent: true },
+      { source: "/en/ayudas", destination: "/en", permanent: true },
+      { source: "/de/ayudas", destination: "/de", permanent: true },
+
       { source: "/index.html", destination: "/", permanent: true },
       { source: "/legal.html", destination: "/legal", permanent: true },
       {

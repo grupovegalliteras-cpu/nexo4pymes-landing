@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import NextLink from "next/link";
 import { ContactDock, SiteFooter, SiteNav } from "@/components/site/chrome";
-import { PLANES, AYUDA } from "@/content/producto";
+import { PLANES } from "@/content/producto";
 import { alternativas, conIdioma, idiomaOBase, type Idioma } from "@/lib/i18n";
 import { esquemaFaq, grafoPagina, urlAbsoluta } from "@/lib/esquema";
 import { waLink } from "@/lib/whatsapp";
@@ -133,16 +133,10 @@ export default async function Servicios({ params }: { params: Promise<{ lang: st
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <NextLink
-              href={L("/#precios")}
+              href={L("/agentes#precios")}
               className="inline-flex h-12 items-center rounded-xl bg-carmesi px-6 text-[15px] font-semibold text-crema transition-colors hover:bg-carmesi-oscuro"
             >
               Ver los precios
-            </NextLink>
-            <NextLink
-              href={L("/ayudas")}
-              className="inline-flex h-12 items-center rounded-xl border border-line-strong px-6 text-[15px] font-semibold transition-colors hover:bg-surface-2"
-            >
-              Hasta {AYUDA.importeMaximo.toLocaleString("es-ES")} € del Govern
             </NextLink>
           </div>
         </div>
@@ -249,7 +243,7 @@ export default async function Servicios({ params }: { params: Promise<{ lang: st
               </li>
             ))}
           </ul>
-          <NextLink href={L("/#precios")} className="mt-6 inline-block text-[15px] font-medium text-brand underline underline-offset-4">
+          <NextLink href={L("/agentes#precios")} className="mt-6 inline-block text-[15px] font-medium text-brand underline underline-offset-4">
             Ver qué incluye cada uno
           </NextLink>
         </div>

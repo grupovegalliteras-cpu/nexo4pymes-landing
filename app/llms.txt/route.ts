@@ -155,7 +155,6 @@ El Kit Digital estatal está cerrado: sus convocatorias finalizaron y la última
 
 - [Portada](${marca.dominio}/): el producto, qué hace, para quién y los tres precios.
 - [Agentes de IA para empresas](${marca.dominio}/servicios): qué es un agente de IA, qué hace, qué no hace, cómo se monta y cuánto cuesta. Es la página que responde a quien acaba de ver un anuncio y quiere comprobar.
-- [Ayudas](${marca.dominio}/ayudas): la convocatoria del Govern explicada, con sus condiciones y sus exclusiones.
 - [Qué obliga por ley](${marca.dominio}/obligaciones): fichaje, VeriFactu y demás obligaciones de una pyme española. Fuentes comprobadas el ${OBLIGACIONES_COMPROBADO}.
 - [VeriFactu: fechas y multas](${marca.dominio}/verifactu): el calendario de aplicación. Fuentes comprobadas el ${VERIFACTU_COMPROBADO}.
 - [Plantilla de registro de jornada](${marca.dominio}/plantillas/registro-de-jornada): plantilla descargable y gratuita.

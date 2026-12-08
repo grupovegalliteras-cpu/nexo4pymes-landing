@@ -133,7 +133,7 @@ export default async function Servicios({ params }: { params: Promise<{ lang: st
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <NextLink
-              href={L("/agentes-ia#precios")}
+              href={L("/agentes#precios")}
               className="inline-flex h-12 items-center rounded-xl bg-carmesi px-6 text-[15px] font-semibold text-crema transition-colors hover:bg-carmesi-oscuro"
             >
               Ver los precios
@@ -249,7 +249,7 @@ export default async function Servicios({ params }: { params: Promise<{ lang: st
               </li>
             ))}
           </ul>
-          <NextLink href={L("/agentes-ia#precios")} className="mt-6 inline-block text-[15px] font-medium text-brand underline underline-offset-4">
+          <NextLink href={L("/agentes#precios")} className="mt-6 inline-block text-[15px] font-medium text-brand underline underline-offset-4">
             Ver qué incluye cada uno
           </NextLink>
         </div>

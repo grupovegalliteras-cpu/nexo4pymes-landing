@@ -95,6 +95,15 @@ const nextConfig = {
       { source: "/es", destination: "/", permanent: true },
       { source: "/es/:path*", destination: "/:path*", permanent: true },
 
+      /* 08/12/2026 — /agentes-ia PASA A LLAMARSE /agentes.
+         La dirección estuvo publicada desde el 29/11, enlazada desde el
+         menú, el pie y cinco artículos, y Google ya la había rastreado.
+         El 301 traslada lo que tuviera ganado y evita el 404 a quien la
+         tenga guardada. No se borra aunque parezca que no sirve. */
+      { source: "/agentes-ia", destination: "/agentes", permanent: true },
+      { source: "/en/agentes-ia", destination: "/en/agentes", permanent: true },
+      { source: "/de/agentes-ia", destination: "/de/agentes", permanent: true },
+
       { source: "/index.html", destination: "/", permanent: true },
       { source: "/legal.html", destination: "/legal", permanent: true },
       {

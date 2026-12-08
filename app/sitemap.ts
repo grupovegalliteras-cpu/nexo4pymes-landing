@@ -42,7 +42,7 @@ const PAGINAS: { ruta: string; prioridad: number; frecuencia: "monthly" | "yearl
      página del sitio con fecha de caducidad y la que sostiene la
      publicidad de diciembre. Cuando cierre el plazo, baja a 0.6. */
   /* La landing del empleado de IA: la portada de noviembre con dirección propia. */
-  { ruta: "/agentes-ia", prioridad: 0.9, frecuencia: "monthly", fecha: "2026-11-29" },
+  { ruta: "/agentes", prioridad: 0.9, frecuencia: "monthly", fecha: "2026-11-29" },
 
   { ruta: "/ayudas", prioridad: 1, frecuencia: "monthly", fecha: HOY },
 

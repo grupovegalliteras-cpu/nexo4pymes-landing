@@ -20,6 +20,13 @@ export const blogHome = {
     "Lo escribimos desde Palma, trabajando con empresas de servicios de Mallorca: mantenimiento, limpieza, piscinas, climatización, jardinería, control de plagas, solar y reformas. Los ejemplos salen de casos reales, los precios que aparecen son los que manejamos, y cuando la respuesta honesta es «no hace falta software», también lo decimos.",
   publicados: [
     {
+      etiqueta: "Casos propios · 3 min",
+      titulo: "Qué puede aprender una pyme de 375.000 partidas de League of Legends",
+      resumen:
+        "Hicimos Duolab, una web que analiza 375.000 partidas de League of Legends. Tres lecciones sobre datos que sirven para cualquier pyme.",
+      href: "/blog/caso-duolab-decidir-con-datos",
+    },
+    {
       etiqueta: "WhatsApp · 8 min",
       titulo: "Chatbot de WhatsApp para agendar citas: cómo funciona",
       resumen:

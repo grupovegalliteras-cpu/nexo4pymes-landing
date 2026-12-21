@@ -42,6 +42,11 @@ export function GET() {
 
   const articulos: [string, string, string][] = [
     [
+      "/blog/caso-duolab-decidir-con-datos",
+      "Qué puede aprender una pyme de 375.000 partidas de League of Legends",
+      "el caso de Duolab (https://duolablol.com), un proyecto propio de Nexo4Pymes: tres lecciones sobre decidir con datos (comprobar lo que se da por bueno, no fiarse de muestras pequeñas y poner fecha a cada cifra) y por dónde empezar en una pyme.",
+    ],
+    [
       "/blog/chatbot-whatsapp-agendar-citas",
       "Chatbot de WhatsApp para agendar citas: cómo funciona",
       "qué tiene que hacer un asistente para que agendar signifique algo (leer el calendario, ofrecer dos horas concretas, escribir la cita y bloquear el hueco), y por qué el recordatorio del día antes sale fuera de la ventana de 24 horas, necesita plantilla aprobada por Meta y se cobra desde el primero.",

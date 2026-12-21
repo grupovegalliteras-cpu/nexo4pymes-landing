@@ -48,6 +48,9 @@ export type Articulo = {
 };
 
 export const ARTICULOS: Articulo[] = [
+  /* 21/12/2026 — CASOS PROPIOS. No sale de una medición de demanda: es
+     un caso nuestro, para enseñar cómo trabajamos los datos. */
+  { ruta: "/blog/caso-duolab-decidir-con-datos", publicado: "2026-12-21" },
   /* 17/11/2026 — LA SEGUNDA TANDA DE WHATSAPP. Se vuelve a medir el
      autocompletado una semana después (demanda-agente-ia-2026-11-17)
      y sale calcado: 674 consultas, las mismas, con una sola entrada

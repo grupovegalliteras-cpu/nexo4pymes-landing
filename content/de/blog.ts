@@ -8,6 +8,13 @@ export const blogHome = {
     "Wir schreiben das aus Palma, in der Arbeit mit Dienstleistungsbetrieben auf ganz Mallorca: Wartung, Reinigung, Pools, Klimatechnik, Garten, Schädlingsbekämpfung, Solar und Renovierung. Die Beispiele stammen aus echten Fällen, die Zahlen sind die, mit denen wir arbeiten — und wenn die ehrliche Antwort «Sie brauchen keine Software» lautet, sagen wir auch das.",
   publicados: [
     {
+      etiqueta: "Eigene Projekte · 3 Min.",
+      titulo: "Was ein kleiner Betrieb aus 375.000 Partien League of Legends lernen kann",
+      resumen:
+        "Wir haben Duolab gebaut, eine Website, die 375.000 Partien auswertet. Drei Lektionen über Daten für jeden Betrieb. Auf Spanisch verfasst.",
+      href: "/blog/caso-duolab-decidir-con-datos",
+    },
+    {
       etiqueta: "WhatsApp · 8 Min.",
       titulo: "Ein WhatsApp-Chatbot, der Termine vergibt",
       resumen:

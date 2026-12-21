@@ -1,0 +1,96 @@
+import Image from "next/image";
+import Link from "@/components/i18n/Enlace";
+import { VolverAlBlog, FechaArticulo } from "@/components/blog/Bloques";
+import { esquemaArticulo, grafoPagina } from "@/lib/esquema";
+import { marca } from "@/content/marca";
+import { fechaPublicacion, fechaRevision } from "@/content/articulos";
+
+<nav aria-label="Ruta de navegación" className="font-mono text-[11px] uppercase tracking-[0.12em] text-fg-3">
+  <Link href="/" className="text-brand">Inicio</Link> › <Link href="/blog" className="text-brand">Blog</Link> › Decidir con datos: el caso Duolab
+</nav>
+
+<div className="mt-6 font-mono text-[11px] uppercase tracking-[0.14em] text-brand">Casos propios · 3 min de lectura</div>
+
+<FechaArticulo ruta="/blog/caso-duolab-decidir-con-datos" />
+
+# Qué puede aprender una pyme de 375.000 partidas de League of Legends
+
+<div className="mt-6 border-l-2 border-brand pl-5 text-[18px] leading-relaxed text-fg">
+  Además de hacer software para empresas, tenemos un proyecto propio que no se parece en nada a un
+  CRM: [Duolab](https://duolablol.com/), una web de League of Legends (LoL) para gente que juega en
+  pareja.
+</div>
+
+Parece un tema lejano a una empresa de reformas o a un taller. Pero el problema de fondo es el mismo: hay muchos datos, muchas opiniones y hay que decidir algo.
+
+## Qué es Duolab
+
+En LoL juegan cinco contra cinco y cada persona elige un personaje. Hay parejas de personajes que se ayudan mucho y otras que solo lo parecen.
+
+Duolab responde a una pregunta: **¿qué dos personajes funcionan mejor juntos?** Para contestarla recogemos partidas reales con la API oficial de Riot Games, la empresa del juego, y calculamos cuánto gana cada pareja. Ahora mismo la web se apoya en unas 375.000 partidas.
+
+<figure className="mt-10">
+  <Image
+    src="/assets/blog/duolab-ranking-duos.jpg"
+    alt="Ranking de dúos de League of Legends en Duolab"
+    width={1466}
+    height={1256}
+    sizes="(min-width: 768px) 720px, 100vw"
+    className="h-auto w-full rounded-tarjeta border border-line"
+  />
+  <figcaption className="mt-3 text-[13.5px] leading-relaxed text-fg-3">El ranking de dúos de Duolab el 21 de diciembre de 2026, con datos del parche 26.23.</figcaption>
+</figure>
+
+## Lección 1: lo que todo el mundo da por bueno puede estar perdiendo
+
+Vayne y Lulu son una pareja clásica. En nuestros datos, juntas ganan el 44,5 % de 661 partidas: pierden más de lo que ganan. Draven y Thresh, en cambio, ganan el 54,9 % de 747. Podéis verlo en el [ranking de dúos](https://duolablol.com/mejores-duos-lol/bot-lane/).
+
+En una empresa pasa igual. Está el servicio que «siempre ha funcionado», el cliente grande que «nos da de comer» o el proveedor «de toda la vida». Puede que sea verdad. Pero hasta que no se ponen las horas y los costes al lado, es una opinión.
+
+## Lección 2: pocos datos engañan más que ninguno
+
+Una pareja que gana 4 partidas de 5 tiene un 80 % de victorias, y eso no significa casi nada. Por eso en Duolab cada porcentaje va con su número de partidas, y ninguna pareja sale en un titular con menos de 100.
+
+Si un anuncio os trajo tres clientes en una semana, todavía no sabéis si el anuncio funciona. Antes de cambiar el presupuesto, esperad a tener más casos.
+
+## Lección 3: el dato tiene fecha de caducidad
+
+El juego cambia cada pocas semanas, así que un ranking antiguo puede ser falso hoy. En Duolab, cada cifra indica de qué versión del juego sale, y los cálculos los rehace un programa: nadie copia números a mano. Explicamos cómo en la [metodología](https://duolablol.com/metodologia/).
+
+Con los precios de los materiales o el margen de un servicio ocurre lo mismo. Un Excel que alguien actualiza «cuando puede» acaba mandando sobre decisiones de hoy con números de hace seis meses.
+
+## Por dónde empezar en vuestra empresa
+
+No hacen falta 375.000 datos. Basta con esto:
+
+1. **Escribid una pregunta concreta.** Por ejemplo: «¿qué servicio nos deja más margen por hora?».
+2. **Mirad qué datos ya tenéis.** Suelen estar repartidos entre facturas, partes de trabajo y WhatsApp.
+3. **Apuntad siempre la cantidad y la fecha** junto a cada porcentaje.
+4. **Automatizad al final**, cuando sepáis que la cuenta es la correcta. Lo contamos en [por qué diagnosticar antes de automatizar](/blog/por-que-diagnosticar-antes-de-automatizar).
+
+Si tenéis la pregunta pero no sabéis de dónde sacar la respuesta, [escribidnos](/contacto) y lo miramos.
+
+Y si en casa alguien juega a LoL, pasadle [Duolab](https://duolablol.com/). También subimos jugadas al [canal de YouTube de Duolab](https://www.youtube.com/@Duolablol).
+
+*Duolab es un proyecto de Nexo4Pymes. No está respaldado por Riot Games. League of Legends es una marca de Riot Games, Inc.*
+
+<VolverAlBlog />
+
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify(
+      grafoPagina([
+        esquemaArticulo({
+          lang: "es",
+          titulo: "Qué puede aprender una pyme de 375.000 partidas de League of Legends",
+          descripcion:
+            "Hicimos Duolab, una web que analiza 375.000 partidas de League of Legends. Tres lecciones sobre datos que sirven para cualquier pyme.",
+          url: `${marca.dominio}/blog/caso-duolab-decidir-con-datos`,
+          fecha: fechaPublicacion("/blog/caso-duolab-decidir-con-datos"),
+          actualizado: fechaRevision("/blog/caso-duolab-decidir-con-datos"),
+        }),
+      ]),
+    ),
+  }}
+/>

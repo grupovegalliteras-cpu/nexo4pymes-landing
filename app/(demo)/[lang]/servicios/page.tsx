@@ -108,7 +108,7 @@ const PREGUNTAS: [string, string][] = [
   ],
   [
     "¿También hacéis automatizaciones e integraciones a medida?",
-    "Sí, pero no es lo que vendemos de catálogo. Si tienes un proceso concreto que quieres automatizar, cuéntalo y te decimos si tiene sentido y qué costaría. Lo construimos sobre herramientas de código abierto, que además es lo que pide la ayuda del Govern.",
+    "Sí, pero no es lo que vendemos de catálogo. Si tienes un proceso concreto que quieres automatizar, cuéntalo y te decimos si tiene sentido y qué costaría. Lo construimos sobre herramientas de código abierto.",
   ],
 ];
 

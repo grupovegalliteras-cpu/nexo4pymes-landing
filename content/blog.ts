@@ -20,6 +20,20 @@ export const blogHome = {
     "Lo escribimos desde Palma, trabajando con empresas de servicios de Mallorca: mantenimiento, limpieza, piscinas, climatización, jardinería, control de plagas, solar y reformas. Los ejemplos salen de casos reales, los precios que aparecen son los que manejamos, y cuando la respuesta honesta es «no hace falta software», también lo decimos.",
   publicados: [
     {
+      etiqueta: "Subvenciones · 7 min",
+      titulo: "Subvención de digitalización para pymes en Baleares 2027: hasta 6.000 € al 100 % (Línea 3.1)",
+      resumen:
+        "Cómo funciona la Línea 3.1 del Govern balear (abre el 22 de enero de 2027 por orden de entrada): qué cubre, quién queda fuera y qué hay que adelantar.",
+      href: "/blog/subvencion-digitalizacion-pymes-baleares-linea-3-1-2027",
+    },
+    {
+      etiqueta: "Operaciones · 7 min",
+      titulo: "Cómo conectar tu web, Holded y tus instaladores sin vivir en Excel ni WhatsApp",
+      resumen:
+        "Cuando vendes instalaciones o servicios técnicos por zonas, copiar pedidos a mano de la web a Holded y liquidar subcontratados en Excel te frena el verano. Así se arregla.",
+      href: "/blog/conectar-web-holded-instaladores-por-zona",
+    },
+    {
       etiqueta: "Casos propios · 3 min",
       titulo: "Qué puede aprender una pyme de 375.000 partidas de League of Legends",
       resumen:

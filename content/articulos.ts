@@ -48,6 +48,10 @@ export type Articulo = {
 };
 
 export const ARTICULOS: Articulo[] = [
+  /* 01/01/2027 — SUBVENCIÓN LÍNEA 3.1 BALEARES 2027 Y CASO OPERATIVO
+     DE EMPRESAS DE INSTALACIONES CON WEB + HOLDED + SUBCONTRATADOS. */
+  { ruta: "/blog/subvencion-digitalizacion-pymes-baleares-linea-3-1-2027", publicado: "2027-01-01" },
+  { ruta: "/blog/conectar-web-holded-instaladores-por-zona", publicado: "2027-01-01" },
   /* 21/12/2026 — CASOS PROPIOS. No sale de una medición de demanda: es
      un caso nuestro, para enseñar cómo trabajamos los datos. */
   { ruta: "/blog/caso-duolab-decidir-con-datos", publicado: "2026-12-21" },

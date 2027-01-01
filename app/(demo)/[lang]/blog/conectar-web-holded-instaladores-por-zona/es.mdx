@@ -1,0 +1,129 @@
+import Link from "@/components/i18n/Enlace";
+import { Destacado, Nota, Senales, CtaPost, VolverAlBlog, FechaArticulo } from "@/components/blog/Bloques";
+import { esquemaArticulo, grafoPagina } from "@/lib/esquema";
+import { marca } from "@/content/marca";
+import { fechaPublicacion, fechaRevision } from "@/content/articulos";
+import { waLink } from "@/lib/whatsapp";
+
+<nav aria-label="Ruta de navegación" className="font-mono text-[11px] uppercase tracking-[0.12em] text-fg-3">
+  <Link href="/" className="text-brand">Inicio</Link> › <Link href="/blog" className="text-brand">Blog</Link> › Conectar web, Holded e instaladores
+</nav>
+
+<div className="mt-6 font-mono text-[11px] uppercase tracking-[0.14em] text-brand">Operaciones · 7 min de lectura</div>
+
+<FechaArticulo ruta="/blog/conectar-web-holded-instaladores-por-zona" />
+
+# Cómo conectar tu web, Holded y tus instaladores sin vivir en Excel ni WhatsApp
+
+<div className="mt-6 border-l-2 border-brand pl-5 text-[18px] leading-relaxed text-fg">
+  En muchas empresas de climatización, piscinas, placas solares, fontanería o reformas de Mallorca
+  pasa exactamente lo mismo: la web trae solicitudes, la facturación va en Holded y en la calle hay
+  técnicos propios y subcontratados. El problema es que **entre una cosa y otra no hay cable**: la
+  oficina hace de puente humano todo el día.
+</div>
+
+En invierno se aguanta. Cuando llega la campaña de verano y las solicitudes se multiplican por
+cuatro, el sistema se rompe: no puedes coger más clientes ni abrir más zonas sin contratar a otra
+persona solo para copiar datos.
+
+## Las cuatro fugas por donde se escapa el dinero
+
+Cuando revisamos cómo trabaja una empresa de instalaciones o mantenimiento de 4 a 15 personas,
+casi siempre aparecen los mismos cuatro atascos:
+
+<Senales items={[
+  { fuerte: "Solicitudes web que se enfrían.", texto: "Entra un formulario en la web, alguien lo lee horas después, crea el contacto a mano en Holded y se olvida de hacer seguimiento a los 10 y 15 días si el cliente no contesta." },
+  { fuerte: "Cobros desconectados de la factura.", texto: "El cliente paga por transferencia o enlace suelto, pero oficina tiene que revisar el banco, casar el pago y picar la factura a mano." },
+  { fuerte: "Instaladores coordinados por WhatsApp.", texto: "Las citas van en mensajes, las fotos del cierre se pierden en grupos y a final de mes alguien se pasa medio día con una hoja de Excel calculando qué comisión corresponde a cada subcontratado." },
+  { fuerte: "Cero visibilidad por zona.", texto: "Sabes cuánto facturaste el mes pasado, pero no qué zona de la isla convierte mejor, qué canal trae clientes rentables ni cuánto tardáis en responder." },
+]}/>
+
+## Por qué Holded solo no basta (y el error de meter subcontratados dentro)
+
+Holded es una gran herramienta para lo que fue hecha: **facturación oficial (preparada para
+[VeriFactu](/blog/verifactu-empresas-servicios-mallorca)), contabilidad, conciliación bancaria,
+stock y CRM**.
+
+El error típico es intentar usarlo también para coordinar instaladores por zona. Ahí chocas con
+tres paredes:
+
+1. **Coste y permisos:** dar usuario de Holded a cada instalador subcontratado encarece licencias y abre puertas de tu ERP donde un colaborador externo no debería entrar.
+2. **Trabajo de campo:** Holded no está pensado para que un técnico en una azotea abra su agenda de hoy, marque estados, haga tres fotos obligatorias y recoja la firma de conformidad en 30 segundos.
+3. **Catálogo y comisiones por zona:** tampoco gestiona un catálogo web con tarifas distintas por zona ni calcula automáticamente liquidaciones de comisiones a subcontratados.
+
+## Cómo lo arreglamos: dos pilares conectados por API
+
+En lugar de tirar Holded o reconstruir un ERP desde cero, dividimos el sistema en dos piezas que se
+hablan solas a través de la API de Holded:
+
+### 1. Holded sigue siendo el pilar fiscal y contable
+- Cada solicitud que entra por la web crea o actualiza automáticamente el **contacto** y abre la **oportunidad** en el embudo de Holded, asigna responsable y programa recordatorios a los 10 y 15 días.
+- Cuando el cliente paga online (Stripe o TPV Redsys), el sistema pide a Holded que emita la **factura oficial** y registre el cobro automáticamente. Las anulaciones y devoluciones pasan siempre por aprobación humana.
+- Cada instalador subcontratado figura en Holded solo como **proveedor** (sin usuario ni acceso), listo para contabilizar su liquidación cuando toque.
+
+### 2. Un panel central interno + app móvil (PWA) para los técnicos
+Encima de Holded montamos una única herramienta de trabajo para el día a día:
+
+- **Zonas y catálogo propio:** defines qué máquinas o servicios se ofrecen en cada zona, con sus tarifas, disponibilidad (sincronizada con el stock de Holded) y responsable asignado. Tu web lee ese catálogo directamente.
+- **PWA para instaladores (sin tiendas de Apple ni Google):** es una web instalable en el móvil que funciona como una app. Cada técnico —propio o subcontratado— ve solo sus trabajos asignados, su agenda, cambia estados y cierra la instalación subiendo fotos y firma.
+- **Liquidación interna sin Excel:** al cerrar cada trabajo, el panel calcula lo que corresponde pagar a cada subcontratado según las reglas pactadas. Oficina solo revisa el resumen mensual, lo aprueba y liquida.
+- **Analítica automática:** un panel que cruza la web y Holded para sacar cada mes solicitudes, ventas, ticket medio y conversión por zona, equipo y origen.
+
+<Destacado titulo="El dato entra una sola vez">
+  <p>
+    El cliente elige en la web y paga online → el contacto, la oportunidad, el cobro y la factura
+    entran solos en Holded → el trabajo salta a la PWA del instalador de esa zona → el instalador
+    cierra con fotos → el panel calcula su comisión y actualiza tus métricas del mes. Nadie copia
+    nada dos veces.
+  </p>
+</Destacado>
+
+## Qué pasa con los costes después de montarlo
+
+Aquí conviene ser transparente desde el minuto uno. Un montaje así tiene dos partes económicas muy
+distintas:
+
+- **La implantación (pago único):** diseñar el circuito, conectar la API de Holded, montar la pasarela de pago, el panel de zonas, la PWA y la analítica. En Baleares, un proyecto de este tipo encaja de lleno en la [subvención Línea 3.1 de hasta 6.000 € al 100 %](/blog/subvencion-digitalizacion-pymes-baleares-linea-3-1-2027).
+- **La operación mensual (cuota SaaS):** una vez en marcha, el panel y la PWA viven en un servidor privado en Europa con base de datos, copias de seguridad diarias de todas las fotografías, supervisión de las APIs (cuando Holded o la pasarela cambian algo) y horas de soporte y pequeñas mejoras. Lo sano es dejar esa cuota desglosada desde el principio para que nunca haya sorpresas.
+
+<Nota>
+  <p>
+    <strong>¿Y si solo haces 10 instalaciones al mes?</strong> Entonces no te hace falta un panel a
+    medida ni una PWA: con conectar los formularios de tu web a Holded y ordenar los avisos te
+    sobra. Esto empieza a pagarse solo cuando el volumen en temporada alta te obliga a meter horas
+    de oficina que no producen.
+  </p>
+</Nota>
+
+<CtaPost
+  titulo="¿Tu oficina hace de puente entre la web, Holded y tus técnicos?"
+  boton="Cuéntanos tu flujo actual"
+  href={waLink("Hola, usamos Holded y queremos conectar nuestra web y la gestión de técnicos sin depender de Excel.")}
+  externo
+>
+  <p>
+    Revisamos cómo trabajáis hoy (qué plan de Holded tenéis, cómo entran vuestros pedidos y cómo
+    coordináis a los técnicos) y os decimos con números reales qué merece la pena conectar y qué no.
+  </p>
+</CtaPost>
+
+<VolverAlBlog />
+
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify(
+      grafoPagina([
+        esquemaArticulo({
+          lang: "es",
+          titulo: "Cómo conectar tu web, Holded y tus instaladores sin vivir en Excel ni WhatsApp",
+          descripcion:
+            "Cuando vendes instalaciones o servicios técnicos por zonas, copiar pedidos a mano de la web a Holded y liquidar subcontratados en Excel te frena el verano. Así se arregla.",
+          url: `${marca.dominio}/blog/conectar-web-holded-instaladores-por-zona`,
+          fecha: fechaPublicacion("/blog/conectar-web-holded-instaladores-por-zona"),
+          actualizado: fechaRevision("/blog/conectar-web-holded-instaladores-por-zona"),
+        }),
+      ]),
+    ),
+  }}
+/>

@@ -1,0 +1,153 @@
+import Link from "@/components/i18n/Enlace";
+import { Destacado, Nota, Senales, CtaPost, VolverAlBlog, FechaArticulo } from "@/components/blog/Bloques";
+import { esquemaArticulo, grafoPagina } from "@/lib/esquema";
+import { marca } from "@/content/marca";
+import { fechaPublicacion, fechaRevision } from "@/content/articulos";
+import { waLink } from "@/lib/whatsapp";
+
+<nav aria-label="Ruta de navegación" className="font-mono text-[11px] uppercase tracking-[0.12em] text-fg-3">
+  <Link href="/" className="text-brand">Inicio</Link> › <Link href="/blog" className="text-brand">Blog</Link> › Subvención digitalización Baleares 2027
+</nav>
+
+<div className="mt-6 font-mono text-[11px] uppercase tracking-[0.14em] text-brand">Subvenciones · 7 min de lectura</div>
+
+<FechaArticulo ruta="/blog/subvencion-digitalizacion-pymes-baleares-linea-3-1-2027" />
+
+# Subvención de digitalización para pymes en Baleares 2027: hasta 6.000 € al 100 % (Línea 3.1)
+
+<div className="mt-6 border-l-2 border-brand pl-5 text-[18px] leading-relaxed text-fg">
+  El **22 de enero de 2027 a las 12:00** abre la anualidad 2027 de la **Línea 3.1 del Govern de les
+  Illes Balears** para digitalizar procesos internos en pymes. Cubre hasta **6.000 € al 100 % (sin
+  IVA)** y se adjudica **por orden de entrada hasta agotar fondos**. Aquí tienes qué entra, quién
+  queda fuera y la letra pequeña que conviene saber antes de pedirla.
+</div>
+
+## Qué es exactamente esta ayuda
+
+Se trata del **Programa III (Digitalización para las pymes) — Línea 3.1: Digitalización en la
+gestión empresarial y marketing digital**, dentro de la convocatoria plurianual 2025-2027 del
+Govern balear cofinanciada con fondos FEDER 2021-2027 (BOIB núm. 38, de 27 de marzo de 2025, con su
+última modificación en el BOIB núm. 153, de 28 de noviembre de 2026).
+
+Los números básicos:
+
+- **Intensidad de la ayuda:** hasta el **100 %** del coste subvencionable (IVA excluido).
+- **Importe máximo:** **6.000 €** por proyecto (mínimo **1.800 €**).
+- **Plazo de solicitud:** del **22 de enero de 2027 a las 12:00** al **15 de febrero de 2027 a las 12:00**.
+- **Criterio de concesión:** concurrencia no competitiva, es decir, **por orden de entrada** hasta agotar crédito. Si presentas el primer día con todo listo, juegas con ventaja; si esperas a febrero, te arriesgas a quedarte sin fondos.
+- **Plazo de ejecución:** desde el día de presentación de la solicitud (nunca antes) hasta el 30 de junio del año siguiente a la notificación de concesión.
+
+## Qué proyectos entran (y qué queda fuera)
+
+La anualidad 2027 exige que la digitalización sea **exclusivamente interna**: procesos propios de
+tu empresa para atender mejor a tus clientes, vender por tu canal propio o quitar trabajo manual a
+la oficina.
+
+Encajan bien proyectos como:
+
+- **Integrar tu web con tu CRM o programa de gestión** (como Holded u otro ERP) para que cada solicitud entre sola con avisos y seguimientos programados.
+- **Implantar pago online propio** en tu web con registro automático del cobro y la factura.
+- **Automatizar la gestión interna de trabajos y equipos** (por ejemplo, asignación de instalaciones por zona, partes con fotos desde el móvil y cálculo interno de liquidaciones).
+- **Analítica e informes automáticos (BI)** para medir ventas, conversión y tiempos por zona o canal.
+- **Automatización de procesos con IA** para uso interno y formación del equipo.
+
+Lo que **no** se subvenciona:
+
+- Productos, apps o plataformas pensadas para **comercializar a terceros** (por ejemplo, montar un marketplace donde otras empresas vendan sus propios productos).
+- **Licencias genéricas** o suscripciones personales (Office, cuentas genéricas de correo, etc.). Si una licencia anual es estrictamente necesaria para operar lo implantado, debe justificarse vinculada a su partida.
+- **Costes de personal propio** o gastos anteriores al 22 de enero de 2027.
+
+## Los tres filtros que dejan fuera a muchas empresas
+
+Antes de redactar una sola línea de la memoria, comprueba estos tres puntos. Si fallas en alguno,
+no pierdas tiempo:
+
+<Senales items={[
+  { fuerte: "Tu CNAE.", texto: "Quedan excluidas las actividades encuadradas en los códigos 45, 46 y 47 del CNAE 2009 (comercio y venta/reparación de vehículos). En cambio, empresas de instalaciones, climatización, mantenimiento, limpieza, reformas o servicios técnicos sí suelen encajar." },
+  { fuerte: "Duplicidad con el Kit Digital.", texto: "No puedes volver a financiar actuaciones que ya te pagó el Programa Kit Digital de Red.es. Si ya usaste el Kit Digital para la web, puedes pedir la Línea 3.1 para conectar la web con tu CRM, el pago online o un panel interno de operaciones, siempre con partidas diferenciadas." },
+  { fuerte: "Digitalización industrial.", texto: "También quedan excluidas las pymes que puedan acogerse al programa específico de modernización productiva y digital industrial de la Conselleria de Empresa." },
+]}/>
+
+## Lo que casi nadie te cuenta: se cobra por reembolso
+
+<Destacado titulo="Tienes que adelantar el dinero antes de cobrar la subvención">
+  <p>
+    La Línea 3.1 <strong>no tiene anticipo</strong>. El orden real es: solicitas el 22 de enero,
+    ejecutas el proyecto, pagas las facturas al proveedor, presentas facturas y justificantes
+    bancarios al Govern, y tras revisar la justificación te reembolsan la ayuda.
+  </p>
+  <p>
+    En un proyecto de 6.000 €, pagarás <strong>7.260 €</strong> al proveedor (6.000 € + 1.260 € de
+    IVA). El IVA lo deduces en tus declaraciones habituales y el Govern te devuelve hasta
+    <strong>6.000 €</strong> si todo está bien justificado. Si tu caja no aguanta ese puente, tenlo
+    previsto antes de arrancar.
+  </p>
+</Destacado>
+
+Otro detalle práctico: **ningún gasto del proyecto puede tener fecha anterior al 22 de enero de
+2027**. El presupuesto puede estar fechado antes para adjuntarlo o prepararlo, pero el contrato,
+los anticipos y las facturas deben ser a partir del inicio oficial tras presentar la solicitud.
+
+## Qué tienes que exigirle al proveedor tecnológico
+
+Las bases ponen condiciones directas sobre quién ejecuta el proyecto. Antes de aceptar un
+presupuesto, revisa que cumpla esto:
+
+1. **Ejecución íntegra en las Illes Balears por escrito.** El proveedor debe ejecutar los trabajos en Baleares (incluidas posibles subcontrataciones) y hacerlo constar expresamente en el presupuesto.
+2. **Referencia exacta a la convocatoria.** Tanto el presupuesto como las facturas futuras deben identificar la convocatoria (Programa III, Línea 3.1) y desglosar cada partida con entregables claros.
+3. **Sin duplicidades con otros proveedores.** Si ya tienes otra empresa rehaciendo tu web, las facturas deben dejar muy claro qué hace cada uno.
+4. **Propiedad de uso y datos en tus cuentas.** Las integraciones, configuraciones y datos deben quedar en cuentas de tu empresa, exportables y sin quedarte atado de pies y manos a un proveedor.
+
+<Nota>
+  <p>
+    <strong>La pregunta que nadie hace hasta el mes 13:</strong> la subvención paga la implantación,
+    pero si montas un panel en la nube con integraciones y copias de seguridad, al terminar el
+    proyecto habrá una cuota mensual de servidor, base de datos y soporte técnico. Pide que te la
+    den desglosada y por escrito desde el primer día, separada de los 6.000 € de la ayuda.
+  </p>
+</Nota>
+
+## Cómo saber si te compensa pedirla ahora
+
+Si ya tienes un proceso concreto que te quita horas todas las semanas —por ejemplo, pasar pedidos
+de tu web a Holded a mano, perseguir presupuestos sin respuesta o llevar partes de técnicos en
+Excel y WhatsApp— esta ayuda te permite dejarlo resuelto prácticamente a coste cero neto. Lo
+explicamos con un caso real en [cómo conectar tu web, Holded y tus instaladores sin vivir en Excel](/blog/conectar-web-holded-instaladores-por-zona).
+
+Si, en cambio, todavía no tienes claro qué problema quieres resolver, no corras solo porque haya
+subvención: [automatizar sin diagnosticar antes](/blog/por-que-diagnosticar-antes-de-automatizar)
+suele acabar en una herramienta que nadie usa.
+
+<CtaPost
+  titulo="¿Quieres llegar al 22 de enero con el presupuesto listo?"
+  boton="Revisar mi proyecto por WhatsApp"
+  href={waLink("Hola, quiero revisar si mi empresa encaja en la subvención Línea 3.1 de Baleares 2027.")}
+  externo
+>
+  <p>
+    Trabajamos desde Palma con ejecución íntegra en las Illes Balears. En una conversación de 15
+    minutos comprobamos si tu CNAE y tu proyecto encajan, qué alcance cabe en los 6.000 € y cuánto
+    costaría mantenerlo después, sin letra pequeña.
+  </p>
+</CtaPost>
+
+<VolverAlBlog />
+
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify(
+      grafoPagina([
+        esquemaArticulo({
+          lang: "es",
+          titulo: "Subvención de digitalización para pymes en Baleares 2027: hasta 6.000 € al 100 % (Línea 3.1)",
+          descripcion:
+            "Cómo funciona la Línea 3.1 del Govern balear (abre el 22 de enero de 2027 por orden de entrada): qué cubre, quién queda fuera y qué hay que adelantar.",
+          url: `${marca.dominio}/blog/subvencion-digitalizacion-pymes-baleares-linea-3-1-2027`,
+          fecha: fechaPublicacion("/blog/subvencion-digitalizacion-pymes-baleares-linea-3-1-2027"),
+          actualizado: fechaRevision("/blog/subvencion-digitalizacion-pymes-baleares-linea-3-1-2027"),
+        }),
+      ]),
+    ),
+  }}
+/>

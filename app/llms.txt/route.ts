@@ -42,6 +42,16 @@ export function GET() {
 
   const articulos: [string, string, string][] = [
     [
+      "/blog/subvencion-digitalizacion-pymes-baleares-linea-3-1-2027",
+      "Subvención de digitalización para pymes en Baleares 2027: hasta 6.000 € al 100 % (Línea 3.1)",
+      "guía práctica de la Línea 3.1 del Govern balear (apertura 22 de enero de 2027 por orden de entrada, hasta 6.000 € sin IVA al 100 %): qué actuaciones internas entran, exclusiones (CNAE 45/46/47, Kit Digital, digitalización industrial), modelo de reembolso sin anticipo y requisitos del proveedor en Illes Balears.",
+    ],
+    [
+      "/blog/conectar-web-holded-instaladores-por-zona",
+      "Cómo conectar tu web, Holded y tus instaladores sin vivir en Excel ni WhatsApp",
+      "cómo resolver el cuello de botella de empresas de instalaciones y servicios técnicos conectando web, pago online y Holded por API con un panel central interno y una PWA para instaladores propios y subcontratados por zona, con liquidación automática de comisiones y analítica mensual.",
+    ],
+    [
       "/blog/caso-duolab-decidir-con-datos",
       "Qué puede aprender una pyme de 375.000 partidas de League of Legends",
       "el caso de Duolab (https://duolablol.com), un proyecto propio de Nexo4Pymes: tres lecciones sobre decidir con datos (comprobar lo que se da por bueno, no fiarse de muestras pequeñas y poner fecha a cada cifra) y por dónde empezar en una pyme.",
